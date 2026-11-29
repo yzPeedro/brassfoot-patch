@@ -721,13 +721,13 @@
       "teamFile": "teams/botev_bul.ban",
       "fields": {
         "manager": {
-          "value": "Stanislav Genchev",
+          "value": "Lachezar Baltanov",
           "sourceUrl": "https://www.365scores.com/football/team/botev-plovdiv-2286/squad",
-          "sourcePublishedAt": "2026-11-23T15:53:33.775493+00:00",
+          "sourcePublishedAt": "2026-11-29T16:30:48.040887+00:00",
           "sourceLevel": "365scores-squad-staff",
           "sourceRole": "Coach",
-          "sourceId": 70907,
-          "recordedAt": "2026-11-23"
+          "sourceId": 236706,
+          "recordedAt": "2026-11-29"
         }
       }
     },
@@ -1358,6 +1358,20 @@
           "sourceRole": "Coach",
           "sourceId": 270028,
           "recordedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "teamFile": "teams/djurgardens_sue.ban",
+      "fields": {
+        "manager": {
+          "value": "Sam Saunders",
+          "sourceUrl": "https://www.365scores.com/football/team/djurgardens-if-1892/squad",
+          "sourcePublishedAt": "2026-11-29T16:30:47.456528+00:00",
+          "sourceLevel": "365scores-squad-staff",
+          "sourceRole": "Coach",
+          "sourceId": 273469,
+          "recordedAt": "2026-11-29"
         }
       }
     },
@@ -2751,13 +2765,13 @@
       "teamFile": "teams/neftci_aze.ban",
       "fields": {
         "manager": {
-          "value": "Rashad Abdullayev",
+          "value": "Yury Vernydub",
           "sourceUrl": "https://www.365scores.com/football/team/neftchi-baku-5425/squad",
-          "sourcePublishedAt": "2026-11-23T15:53:33.775493+00:00",
+          "sourcePublishedAt": "2026-11-29T16:30:48.040887+00:00",
           "sourceLevel": "365scores-squad-staff",
           "sourceRole": "Coach",
-          "sourceId": 229048,
-          "recordedAt": "2026-11-23"
+          "sourceId": 75272,
+          "recordedAt": "2026-11-29"
         }
       }
     },
@@ -3381,13 +3395,13 @@
       "teamFile": "teams/ruzomberok_slk.ban",
       "fields": {
         "manager": {
-          "value": "Jaroslav Kostl",
+          "value": "Michal Ščasný",
           "sourceUrl": "https://www.365scores.com/football/team/mfk-ruzomberok-2113/squad",
-          "sourcePublishedAt": "2026-11-23T15:53:33.583828+00:00",
+          "sourcePublishedAt": "2026-11-29T16:30:47.881376+00:00",
           "sourceLevel": "365scores-squad-staff",
           "sourceRole": "Coach",
-          "sourceId": 108284,
-          "recordedAt": "2026-11-23"
+          "sourceId": 176238,
+          "recordedAt": "2026-11-29"
         }
       }
     },
@@ -3584,6 +3598,20 @@
           "sourceRole": "Coach",
           "sourceId": 226223,
           "recordedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "teamFile": "teams/sparta_tch.ban",
+      "fields": {
+        "manager": {
+          "value": "Ronny Deila",
+          "sourceUrl": "https://www.365scores.com/football/team/sparta-praha-1788/squad",
+          "sourcePublishedAt": "2026-11-29T16:30:47.391028+00:00",
+          "sourceLevel": "365scores-squad-staff",
+          "sourceRole": "Coach",
+          "sourceId": 73036,
+          "recordedAt": "2026-11-29"
         }
       }
     },

@@ -2250,6 +2250,46 @@
       "teamFile": "teams/olympiquemarseile_fra.ban",
       "action": "add",
       "source": "docs/releases/v2026.6.24.md"
+    },
+    {
+      "version": "2026.6.25",
+      "date": "2026-11-29",
+      "player": "Yahya Kalley",
+      "teamFile": "teams/DBatumi_Geo.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.25.md"
+    },
+    {
+      "version": "2026.6.25",
+      "date": "2026-11-29",
+      "player": "Henrick Do Marcolino",
+      "teamFile": "teams/rennes_fr.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.25.md"
+    },
+    {
+      "version": "2026.6.25",
+      "date": "2026-11-29",
+      "player": "Aaron Ibrahim",
+      "teamFile": "teams/royalantwerp_bel.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.25.md"
+    },
+    {
+      "version": "2026.6.25",
+      "date": "2026-11-29",
+      "player": "Timur Tuterov",
+      "teamFile": "teams/sunderland_ing.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.25.md"
+    },
+    {
+      "version": "2026.6.25",
+      "date": "2026-11-29",
+      "player": "Tomás Rodrigues",
+      "teamFile": "teams/vitoriaguimaraes_por.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.25.md"
     }
   ]
 }
