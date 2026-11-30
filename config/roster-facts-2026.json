@@ -2290,6 +2290,14 @@
       "teamFile": "teams/vitoriaguimaraes_por.ban",
       "action": "add",
       "source": "docs/releases/v2026.6.25.md"
+    },
+    {
+      "version": "2026.6.26",
+      "date": "2026-11-30",
+      "player": "João Bezerra",
+      "teamFile": "teams/internacional_bra.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.26.md"
     }
   ]
 }
