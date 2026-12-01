@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "productName": "Brasfoot Mega Patch",
   "PATCH_YEAR": 2026,
-  "version": "2026.6.26",
+  "version": "2026.6.27",
   "channel": "stable",
-  "releaseNotes": "Adiciona um jogador e atualiza 15 idades.",
+  "releaseNotes": "Atualiza 16 idades.",
   "repository": "yzPeedro/brassfoot-patch",
   "siteUrl": "https://yzpeedro.github.io/brassfoot-patch/",
   "platforms": [
