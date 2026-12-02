@@ -3269,13 +3269,13 @@
       "teamFile": "teams/realzaragoza_esp.ban",
       "fields": {
         "manager": {
-          "value": "David Navarro",
+          "value": "Ibai Gómez",
           "sourceUrl": "https://www.365scores.com/football/team/real-zaragoza-145/squad",
-          "sourcePublishedAt": "2026-11-23T15:53:31.489837+00:00",
+          "sourcePublishedAt": "2026-12-02T13:10:11.608280+00:00",
           "sourceLevel": "365scores-squad-staff",
           "sourceRole": "Coach",
-          "sourceId": 234648,
-          "recordedAt": "2026-11-23"
+          "sourceId": 273806,
+          "recordedAt": "2026-12-02"
         }
       }
     },
@@ -3759,13 +3759,13 @@
       "teamFile": "teams/sturmgraz_aut.ban",
       "fields": {
         "manager": {
-          "value": "Fabio Ingolitsch",
+          "value": "Christoph Witamwas",
           "sourceUrl": "https://www.365scores.com/football/team/sturm-graz-1741/squad",
-          "sourcePublishedAt": "2026-11-23T15:53:32.987730+00:00",
+          "sourcePublishedAt": "2026-12-02T13:10:13.478984+00:00",
           "sourceLevel": "365scores-squad-staff",
           "sourceRole": "Coach",
-          "sourceId": 186685,
-          "recordedAt": "2026-11-23"
+          "sourceId": 273837,
+          "recordedAt": "2026-12-02"
         }
       }
     },

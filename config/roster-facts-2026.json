@@ -2298,6 +2298,70 @@
       "teamFile": "teams/internacional_bra.ban",
       "action": "add",
       "source": "docs/releases/v2026.6.26.md"
+    },
+    {
+      "version": "2026.6.28",
+      "date": "2026-12-02",
+      "player": "Zulu",
+      "teamFile": "teams/americamg_bra.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.28.md"
+    },
+    {
+      "version": "2026.6.28",
+      "date": "2026-12-02",
+      "player": "Ahmed Saeed",
+      "teamFile": "teams/djurgardens_sue.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.28.md"
+    },
+    {
+      "version": "2026.6.28",
+      "date": "2026-12-02",
+      "player": "Carl Selfvén",
+      "teamFile": "teams/djurgardens_sue.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.28.md"
+    },
+    {
+      "version": "2026.6.28",
+      "date": "2026-12-02",
+      "player": "Kalipha Jawla",
+      "teamFile": "teams/djurgardens_sue.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.28.md"
+    },
+    {
+      "version": "2026.6.28",
+      "date": "2026-12-02",
+      "player": "Max Croon",
+      "teamFile": "teams/djurgardens_sue.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.28.md"
+    },
+    {
+      "version": "2026.6.28",
+      "date": "2026-12-02",
+      "player": "Milian Jansson",
+      "teamFile": "teams/djurgardens_sue.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.28.md"
+    },
+    {
+      "version": "2026.6.28",
+      "date": "2026-12-02",
+      "player": "Zulu",
+      "teamFile": "teams/florestace.ban",
+      "action": "remove",
+      "source": "docs/releases/v2026.6.28.md"
+    },
+    {
+      "version": "2026.6.28",
+      "date": "2026-12-02",
+      "player": "Ian Hoffmann",
+      "teamFile": "teams/lechpoznan_pol.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.28.md"
     }
   ]
 }
