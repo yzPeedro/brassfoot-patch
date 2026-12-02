@@ -1,7 +1,25 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-01T10:43:30-03:00",
+  "updatedAt": "2026-12-02T10:12:35-03:00",
   "entries": [
+    {
+      "id": "patch-2026-6-28",
+      "version": "2026.6.28",
+      "date": "2026-12-02T10:12:35-03:00",
+      "title": "Sete vínculos e dois técnicos atualizados",
+      "kind": "patch",
+      "summary": "Registra uma transferência, adiciona seis jogadores e atualiza 18 idades e dois técnicos.",
+      "changes": [
+        "Zulu deixa Floresta e passa a integrar América-MG.",
+        "Seis jogadores adicionados em dois clubes.",
+        "18 idades atualizadas.",
+        "Real Zaragoza: Ibai Gómez assume como técnico.",
+        "Sturm Graz: Christoph Witamwas assume como técnico.",
+        "Diferenças sem confirmação ficaram retidas e os últimos dados publicados foram preservados.",
+        "Hub 1.4.5, executável, ligas, escudos, camisas e campo animado permanecem iguais."
+      ],
+      "url": "https://github.com/yzPeedro/brassfoot-patch/releases/tag/v2026.6.28"
+    },
     {
       "id": "patch-2026-6-27",
       "version": "2026.6.27",
