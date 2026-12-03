@@ -452,6 +452,20 @@
       }
     },
     {
+      "teamFile": "teams/atleticogoianiense_bra.ban",
+      "fields": {
+        "manager": {
+          "value": "Ricardo Catalá",
+          "sourceUrl": "https://www.365scores.com/football/team/atletico-goianiense-5918/squad",
+          "sourcePublishedAt": "2026-12-03T13:33:57.373046+00:00",
+          "sourceLevel": "365scores-squad-staff",
+          "sourceRole": "Coach",
+          "sourceId": 81291,
+          "recordedAt": "2026-12-03"
+        }
+      }
+    },
+    {
       "teamFile": "teams/azalkmaar_hol.ban",
       "fields": {
         "manager": {
@@ -1309,13 +1323,13 @@
       "teamFile": "teams/dinamokiev_ucr.ban",
       "fields": {
         "manager": {
-          "value": "Igor Kostyuk",
+          "value": "Maciej Kędziorek",
           "sourceUrl": "https://www.365scores.com/football/team/dynamo-kyiv-1956/squad",
-          "sourcePublishedAt": "2026-11-23T15:53:33.292578+00:00",
+          "sourcePublishedAt": "2026-12-03T13:33:56.456781+00:00",
           "sourceLevel": "365scores-squad-staff",
           "sourceRole": "Coach",
-          "sourceId": 228483,
-          "recordedAt": "2026-11-23"
+          "sourceId": 147791,
+          "recordedAt": "2026-12-03"
         }
       }
     },

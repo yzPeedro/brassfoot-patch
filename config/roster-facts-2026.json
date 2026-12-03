@@ -2362,6 +2362,14 @@
       "teamFile": "teams/lechpoznan_pol.ban",
       "action": "add",
       "source": "docs/releases/v2026.6.28.md"
+    },
+    {
+      "version": "2026.6.29",
+      "date": "2026-12-03",
+      "player": "Jhonny",
+      "teamFile": "teams/flurj.ban",
+      "action": "remove",
+      "source": "docs/releases/v2026.6.29.md"
     }
   ]
 }
