@@ -1,7 +1,24 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02T10:12:35-03:00",
+  "updatedAt": "2026-12-03T10:36:41-03:00",
   "entries": [
+    {
+      "id": "patch-2026-6-29",
+      "version": "2026.6.29",
+      "date": "2026-12-03T10:36:41-03:00",
+      "title": "Um vínculo e dois técnicos atualizados",
+      "kind": "patch",
+      "summary": "Retira um jogador e atualiza 19 idades e dois técnicos.",
+      "changes": [
+        "Jhonny retirado de Fluminense.",
+        "19 idades atualizadas.",
+        "Atlético Goianiense: Ricardo Catalá assume como técnico.",
+        "Dinamo Kiev: Maciej Kędziorek assume como técnico.",
+        "Diferenças sem confirmação ficaram retidas e os últimos dados publicados foram preservados.",
+        "Hub 1.4.5, executável, ligas, escudos, camisas e campo animado permanecem iguais."
+      ],
+      "url": "https://github.com/yzPeedro/brassfoot-patch/releases/tag/v2026.6.29"
+    },
     {
       "id": "patch-2026-6-28",
       "version": "2026.6.28",
