@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "status": "published",
-  "publishedVersion": "2026.6.29",
-  "publishedAt": "2026-12-03T13:49:25.791212+00:00",
-  "assetName": "Brasfoot-Mega-Patch-2026.6.29-windows-x64.exe",
+  "publishedVersion": "2026.6.30",
+  "publishedAt": "2026-12-04T13:13:16.674733+00:00",
+  "assetName": "Brasfoot-Mega-Patch-2026.6.30-windows-x64.exe",
   "downloadUrl": "https://github.com/yzPeedro/brassfoot-patch/releases/latest/download/Brasfoot-Mega-Patch-windows-x64.exe",
   "fileSizeBytes": 7409152,
-  "sha256": "488f14952407adf8bfd2a3601741464251934930071af7296355cd2b5bfb498d",
+  "sha256": "ba82b015cbee58f65ff1388586684401770ebaf2e8b1e037778fbbbd5425a318",
   "competitionSeason": 2026,
   "editionStatus": "stable",
   "compatibilityVerifiedInGame": false,
   "gameplayVerified": false,
-  "releaseNotes": "Retira um jogador e atualiza 19 idades e dois técnicos."
+  "releaseNotes": "Retira dois jogadores e atualiza 15 idades e dois técnicos."
 }
