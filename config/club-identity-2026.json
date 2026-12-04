@@ -259,13 +259,13 @@
       "teamFile": "teams/almeria_esp.ban",
       "fields": {
         "manager": {
-          "value": "Francisco Pimienta",
+          "value": "Xavier García Pimienta",
           "sourceUrl": "https://www.365scores.com/football/team/almeria-138/squad",
-          "sourcePublishedAt": "2026-11-23T15:53:31.451717+00:00",
+          "sourcePublishedAt": "2026-12-04T12:58:59.391127+00:00",
           "sourceLevel": "365scores-squad-staff",
           "sourceRole": "Coach",
           "sourceId": 57748,
-          "recordedAt": "2026-11-23"
+          "recordedAt": "2026-12-04"
         }
       }
     },
@@ -952,6 +952,20 @@
           "sourceRole": "Coach",
           "sourceId": 42620,
           "recordedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "teamFile": "teams/ceara_bra.ban",
+      "fields": {
+        "manager": {
+          "value": "Alex",
+          "sourceUrl": "https://www.365scores.com/football/team/ceara-1781/squad",
+          "sourcePublishedAt": "2026-12-04T12:59:00.963447+00:00",
+          "sourceLevel": "365scores-squad-staff",
+          "sourceRole": "Coach",
+          "sourceId": 3596,
+          "recordedAt": "2026-12-04"
         }
       }
     },

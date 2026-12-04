@@ -1,7 +1,24 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T10:36:41-03:00",
+  "updatedAt": "2026-12-04T10:01:13-03:00",
   "entries": [
+    {
+      "id": "patch-2026-6-30",
+      "version": "2026.6.30",
+      "date": "2026-12-04T10:01:13-03:00",
+      "title": "Dois vínculos e dois técnicos atualizados",
+      "kind": "patch",
+      "summary": "Retira dois jogadores e atualiza 15 idades e dois técnicos.",
+      "changes": [
+        "Gabriel Girotto e Jaderson retirados de RB Bragantino e Remo.",
+        "15 idades atualizadas.",
+        "Almería: Xavier García Pimienta assume como técnico.",
+        "Ceará: Alex assume como técnico.",
+        "Diferenças sem confirmação ficaram retidas e os últimos dados publicados foram preservados.",
+        "Hub 1.4.5, executável, ligas, escudos, camisas e campo animado permanecem iguais."
+      ],
+      "url": "https://github.com/yzPeedro/brassfoot-patch/releases/tag/v2026.6.30"
+    },
     {
       "id": "patch-2026-6-29",
       "version": "2026.6.29",
