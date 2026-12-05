@@ -2386,6 +2386,14 @@
       "teamFile": "teams/remo.ban",
       "action": "remove",
       "source": "docs/releases/v2026.6.30.md"
+    },
+    {
+      "version": "2026.6.31",
+      "date": "2026-12-05",
+      "player": "Noah Codjo-Evora",
+      "teamFile": "teams/bayern_ale.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.31.md"
     }
   ]
 }
