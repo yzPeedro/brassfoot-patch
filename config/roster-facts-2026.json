@@ -2394,6 +2394,54 @@
       "teamFile": "teams/bayern_ale.ban",
       "action": "add",
       "source": "docs/releases/v2026.6.31.md"
+    },
+    {
+      "version": "2026.6.32",
+      "date": "2026-12-07",
+      "player": "Hudson",
+      "teamFile": "teams/avai_bra.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.32.md"
+    },
+    {
+      "version": "2026.6.32",
+      "date": "2026-12-07",
+      "player": "Gilberto",
+      "teamFile": "teams/botafogopb_bra.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.32.md"
+    },
+    {
+      "version": "2026.6.32",
+      "date": "2026-12-07",
+      "player": "Romarinho",
+      "teamFile": "teams/botafogopb_bra.ban",
+      "action": "remove",
+      "source": "docs/releases/v2026.6.32.md"
+    },
+    {
+      "version": "2026.6.32",
+      "date": "2026-12-07",
+      "player": "Pedrão",
+      "teamFile": "teams/maccabihaifa_isr.ban",
+      "action": "remove",
+      "source": "docs/releases/v2026.6.32.md"
+    },
+    {
+      "version": "2026.6.32",
+      "date": "2026-12-07",
+      "player": "Tyrese Noubissie",
+      "teamFile": "teams/strasbourg_fra.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.32.md"
+    },
+    {
+      "version": "2026.6.32",
+      "date": "2026-12-07",
+      "player": "Robert Renan",
+      "teamFile": "teams/zenit_rus.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.32.md"
     }
   ]
 }
