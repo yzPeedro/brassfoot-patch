@@ -10,6 +10,7 @@ import zipfile
 from pathlib import Path
 
 from tools import estaduais_data
+from tools.java_compat import JAVAC_RELEASE
 from tools.patch_continental_cups_2026 import write_executable
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -140,7 +141,7 @@ def build(source: Path, destination: Path, source_cfg: Path, output_cfg: Path, j
         transformer = work / "transformer"
         classes.mkdir()
         transformer.mkdir()
-        run([javac, "--release", "8", "-encoding", "UTF-8", "-cp", source, "-d", classes,
+        run([javac, "--release", JAVAC_RELEASE, "-encoding", "UTF-8", "-cp", source, "-d", classes,
              SOURCE / "best" / "CompBrasil2026.java", helper_dir / "CompBrasil2026Data.java",
              SOURCE / "best" / "CompEstaduais.java", helper_dir / "CompEstaduaisData.java",
              SOURCE / "best" / "CompJuniores.java",
