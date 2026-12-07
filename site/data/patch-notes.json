@@ -1,7 +1,21 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T10:41:47-03:00",
+  "updatedAt": "2026-12-07T18:34:11-03:00",
   "entries": [
+    {
+      "id": "patch-2026-6-33",
+      "version": "2026.6.33",
+      "date": "2026-12-07T18:34:11-03:00",
+      "title": "Novo jogo abrindo com a Temporada 2026 no Java 7",
+      "kind": "patch",
+      "summary": "Torna a Temporada 2026 compatível com o Java 7, a versão mínima aceita pelo jogo; nesses computadores, o novo jogo não abria ou ficava carregando.",
+      "changes": [
+        "Competições, estaduais, copas, juniores e a tela de países da Temporada 2026 compilados para Java 7, a versão mínima aceita pelo jogo.",
+        "Corrige o novo jogo que não abria ou ficava carregando em computadores com Java 7.",
+        "Elencos, ligas, escudos, camisas, hub 1.4.5 e campo animado permanecem iguais."
+      ],
+      "url": "https://github.com/yzPeedro/brassfoot-patch/releases/tag/v2026.6.33"
+    },
     {
       "id": "patch-2026-6-32",
       "version": "2026.6.32",
