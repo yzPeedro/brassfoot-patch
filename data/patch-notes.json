@@ -1,7 +1,24 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T09:11:56-03:00",
+  "updatedAt": "2026-12-07T10:41:47-03:00",
   "entries": [
+    {
+      "id": "patch-2026-6-32",
+      "version": "2026.6.32",
+      "date": "2026-12-07T10:41:47-03:00",
+      "title": "Seis vínculos e um técnico atualizados",
+      "kind": "patch",
+      "summary": "Adiciona quatro jogadores, retira dois e atualiza 42 idades e um técnico.",
+      "changes": [
+        "Quatro jogadores adicionados em quatro clubes.",
+        "Romarinho e Pedrão retirados de Botafogo PB e Maccabi Haifa.",
+        "42 idades atualizadas.",
+        "Botev Plovdiv: Aleksandar Tomash assume como técnico.",
+        "Diferenças sem confirmação ficaram retidas e os últimos dados publicados foram preservados.",
+        "Hub 1.4.5, executável, ligas, escudos, camisas e campo animado permanecem iguais."
+      ],
+      "url": "https://github.com/yzPeedro/brassfoot-patch/releases/tag/v2026.6.32"
+    },
     {
       "id": "patch-2026-6-31",
       "version": "2026.6.31",
