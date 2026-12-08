@@ -749,13 +749,13 @@
       "teamFile": "teams/botosani_rom.ban",
       "fields": {
         "manager": {
-          "value": "Marius Croitoru",
+          "value": "Felip Ortiz",
           "sourceUrl": "https://www.365scores.com/football/team/fc-botosani-12365/squad",
-          "sourcePublishedAt": "2026-11-23T15:53:34.626643+00:00",
+          "sourcePublishedAt": "2026-12-08T14:15:28.964415+00:00",
           "sourceLevel": "365scores-squad-staff",
           "sourceRole": "Coach",
-          "sourceId": 134969,
-          "recordedAt": "2026-11-23"
+          "sourceId": 176373,
+          "recordedAt": "2026-12-08"
         }
       }
     },
@@ -1449,13 +1449,13 @@
       "teamFile": "teams/elche_esp.ban",
       "fields": {
         "manager": {
-          "value": "Martin Anselmi",
+          "value": "Pepe Contreras",
           "sourceUrl": "https://www.365scores.com/football/team/elche-156/squad",
-          "sourcePublishedAt": "2026-11-23T15:53:31.705109+00:00",
+          "sourcePublishedAt": "2026-12-08T14:15:25.612649+00:00",
           "sourceLevel": "365scores-squad-staff",
           "sourceRole": "Coach",
-          "sourceId": 108104,
-          "recordedAt": "2026-11-23"
+          "sourceId": 274340,
+          "recordedAt": "2026-12-08"
         }
       }
     },
@@ -3549,13 +3549,13 @@
       "teamFile": "teams/sivasspor_tur.ban",
       "fields": {
         "manager": {
-          "value": "Çağdaş Çavuş",
+          "value": "Ziya Erdal",
           "sourceUrl": "https://www.365scores.com/football/team/sivasspor-948/squad",
-          "sourcePublishedAt": "2026-11-23T15:53:32.572119+00:00",
+          "sourcePublishedAt": "2026-12-08T14:15:26.422011+00:00",
           "sourceLevel": "365scores-squad-staff",
           "sourceRole": "Coach",
-          "sourceId": 269969,
-          "recordedAt": "2026-11-23"
+          "sourceId": 274393,
+          "recordedAt": "2026-12-08"
         }
       }
     },
@@ -3605,13 +3605,13 @@
       "teamFile": "teams/sonderjyske_din.ban",
       "fields": {
         "manager": {
-          "value": "Fatah Abdirahman",
+          "value": "Simon Poulsen",
           "sourceUrl": "https://www.365scores.com/football/team/sonderjyske-1835/squad",
-          "sourcePublishedAt": "2026-11-23T15:53:33.261535+00:00",
+          "sourcePublishedAt": "2026-12-08T14:15:27.406366+00:00",
           "sourceLevel": "365scores-squad-staff",
-          "sourceRole": "Manager",
-          "sourceId": 242285,
-          "recordedAt": "2026-11-23"
+          "sourceRole": "Coach",
+          "sourceId": 271684,
+          "recordedAt": "2026-12-08"
         }
       }
     },

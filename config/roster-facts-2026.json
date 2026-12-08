@@ -2442,6 +2442,38 @@
       "teamFile": "teams/zenit_rus.ban",
       "action": "add",
       "source": "docs/releases/v2026.6.32.md"
+    },
+    {
+      "version": "2026.6.33",
+      "date": "2026-12-08",
+      "player": "Breiner Camilo",
+      "teamFile": "teams/avai_bra.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.33.md"
+    },
+    {
+      "version": "2026.6.33",
+      "date": "2026-12-08",
+      "player": "Andre Pereira",
+      "teamFile": "teams/botafogopb_bra.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.33.md"
+    },
+    {
+      "version": "2026.6.33",
+      "date": "2026-12-08",
+      "player": "Igor Maduro",
+      "teamFile": "teams/botafogopb_bra.ban",
+      "action": "remove",
+      "source": "docs/releases/v2026.6.33.md"
+    },
+    {
+      "version": "2026.6.33",
+      "date": "2026-12-08",
+      "player": "Yago Felipe",
+      "teamFile": "teams/chapecoense_bra.ban",
+      "action": "remove",
+      "source": "docs/releases/v2026.6.33.md"
     }
   ]
 }

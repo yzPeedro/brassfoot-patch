@@ -1,7 +1,24 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T10:41:47-03:00",
+  "updatedAt": "2026-12-08T11:17:56-03:00",
   "entries": [
+    {
+      "id": "patch-2026-6-33",
+      "version": "2026.6.33",
+      "date": "2026-12-08T11:17:56-03:00",
+      "title": "Quatro vínculos e quatro técnicos atualizados",
+      "kind": "patch",
+      "summary": "Adiciona dois jogadores, retira dois e atualiza 18 idades e quatro técnicos.",
+      "changes": [
+        "Breiner Camilo e Andre Pereira adicionados a Avaí e Botafogo PB.",
+        "Igor Maduro e Yago Felipe retirados de Botafogo PB e Chapecoense.",
+        "18 idades atualizadas.",
+        "Quatro técnicos atualizados.",
+        "Diferenças sem confirmação ficaram retidas e os últimos dados publicados foram preservados.",
+        "Hub 1.4.5, executável, ligas, escudos, camisas e campo animado permanecem iguais."
+      ],
+      "url": "https://github.com/yzPeedro/brassfoot-patch/releases/tag/v2026.6.33"
+    },
     {
       "id": "patch-2026-6-32",
       "version": "2026.6.32",
