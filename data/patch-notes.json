@@ -1,7 +1,27 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T11:17:56-03:00",
+  "updatedAt": "2026-12-09T11:27:51-03:00",
   "entries": [
+    {
+      "id": "patch-2026-6-34",
+      "version": "2026.6.34",
+      "date": "2026-12-09T11:27:51-03:00",
+      "title": "13 vínculos e seis técnicos atualizados",
+      "kind": "patch",
+      "summary": "Registra três transferências, adiciona nove jogadores, retira um e atualiza 20 idades e seis técnicos.",
+      "changes": [
+        "Hildeberto Pereira deixa Operário PR e passa a integrar Ceará.",
+        "Igor Bohn deixa Avaí e passa a integrar Ceará.",
+        "Miranda deixa Operário PR e passa a integrar Ceará.",
+        "Nove jogadores adicionados em quatro clubes.",
+        "Brandon Dominguès retirado de Real Oviedo.",
+        "20 idades atualizadas.",
+        "Seis técnicos atualizados.",
+        "Diferenças sem confirmação ficaram retidas e os últimos dados publicados foram preservados.",
+        "Hub 1.4.5, executável, ligas, escudos, camisas e campo animado permanecem iguais."
+      ],
+      "url": "https://github.com/yzPeedro/brassfoot-patch/releases/tag/v2026.6.34"
+    },
     {
       "id": "patch-2026-6-33",
       "version": "2026.6.33",
