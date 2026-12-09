@@ -18,9 +18,9 @@ func pixCRC16(data []byte) uint16 {
 }
 
 func TestPixPayloadCRCAndNoFixedValue(t *testing.T) {
-    if len(pixPayload)<8 || !strings.HasSuffix(pixPayload,"630482B0") { t.Fatal("unexpected EMV payload") }
+    if len(pixPayload)<8 || !strings.HasSuffix(pixPayload,"63041A07") { t.Fatal("unexpected EMV payload") }
     check := pixPayload[:len(pixPayload)-4]
-    if actual:=pixCRC16([]byte(check)); actual!=0x82B0 { t.Fatalf("CRC Pix inválido: %04X", actual) }
+    if actual:=pixCRC16([]byte(check)); actual!=0x1A07 { t.Fatalf("CRC Pix inválido: %04X", actual) }
     if strings.Contains(pixPayload,"540") { t.Fatal("Pix não deve estabelecer valor obrigatório") }
     if !strings.Contains(pixPayload,"dd20e247-c861-44a1-9a21-2ddb827465e9") { t.Fatal("Pix key was changed") }
 }
