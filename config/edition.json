@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "productName": "Brasfoot Mega Patch",
   "PATCH_YEAR": 2026,
-  "version": "2026.6.33",
+  "version": "2026.6.34",
   "channel": "stable",
-  "releaseNotes": "Adiciona dois jogadores, retira dois e atualiza 18 idades e quatro técnicos.",
+  "releaseNotes": "Registra três transferências, adiciona nove jogadores, retira um e atualiza 20 idades e seis técnicos.",
   "repository": "yzPeedro/brassfoot-patch",
   "siteUrl": "https://yzpeedro.github.io/brassfoot-patch/",
   "platforms": [

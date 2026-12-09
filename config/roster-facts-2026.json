@@ -2474,6 +2474,134 @@
       "teamFile": "teams/chapecoense_bra.ban",
       "action": "remove",
       "source": "docs/releases/v2026.6.33.md"
+    },
+    {
+      "version": "2026.6.34",
+      "date": "2026-12-09",
+      "player": "Igor Bohn",
+      "teamFile": "teams/avai_bra.ban",
+      "action": "remove",
+      "source": "docs/releases/v2026.6.34.md"
+    },
+    {
+      "version": "2026.6.34",
+      "date": "2026-12-09",
+      "player": "Hildeberto Pereira",
+      "teamFile": "teams/ceara_bra.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.34.md"
+    },
+    {
+      "version": "2026.6.34",
+      "date": "2026-12-09",
+      "player": "Igor Bohn",
+      "teamFile": "teams/ceara_bra.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.34.md"
+    },
+    {
+      "version": "2026.6.34",
+      "date": "2026-12-09",
+      "player": "Lucas Marques",
+      "teamFile": "teams/ceara_bra.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.34.md"
+    },
+    {
+      "version": "2026.6.34",
+      "date": "2026-12-09",
+      "player": "Miranda",
+      "teamFile": "teams/ceara_bra.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.34.md"
+    },
+    {
+      "version": "2026.6.34",
+      "date": "2026-12-09",
+      "player": "Nicolas Careca",
+      "teamFile": "teams/ceara_bra.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.34.md"
+    },
+    {
+      "version": "2026.6.34",
+      "date": "2026-12-09",
+      "player": "Angelo Agbejoye",
+      "teamFile": "teams/djurgardens_sue.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.34.md"
+    },
+    {
+      "version": "2026.6.34",
+      "date": "2026-12-09",
+      "player": "Christopher Sliwo",
+      "teamFile": "teams/djurgardens_sue.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.34.md"
+    },
+    {
+      "version": "2026.6.34",
+      "date": "2026-12-09",
+      "player": "Vincent Larsson",
+      "teamFile": "teams/djurgardens_sue.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.34.md"
+    },
+    {
+      "version": "2026.6.34",
+      "date": "2026-12-09",
+      "player": "Jerayno Schaken",
+      "teamFile": "teams/feynoord_hol.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.34.md"
+    },
+    {
+      "version": "2026.6.34",
+      "date": "2026-12-09",
+      "player": "Albert Gomez",
+      "teamFile": "teams/neftci_aze.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.34.md"
+    },
+    {
+      "version": "2026.6.34",
+      "date": "2026-12-09",
+      "player": "Alen Skribek",
+      "teamFile": "teams/neftci_aze.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.34.md"
+    },
+    {
+      "version": "2026.6.34",
+      "date": "2026-12-09",
+      "player": "Denzel Jubitana",
+      "teamFile": "teams/neftci_aze.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.34.md"
+    },
+    {
+      "version": "2026.6.34",
+      "date": "2026-12-09",
+      "player": "Hildeberto Pereira",
+      "teamFile": "teams/operario_pr.ban",
+      "action": "remove",
+      "source": "docs/releases/v2026.6.34.md"
+    },
+    {
+      "version": "2026.6.34",
+      "date": "2026-12-09",
+      "player": "Miranda",
+      "teamFile": "teams/operario_pr.ban",
+      "action": "remove",
+      "source": "docs/releases/v2026.6.34.md"
+    },
+    {
+      "version": "2026.6.34",
+      "date": "2026-12-09",
+      "player": "Brandon Dominguès",
+      "teamFile": "teams/realoviedo_esp.ban",
+      "action": "remove",
+      "source": "docs/releases/v2026.6.34.md"
     }
   ]
 }

@@ -623,13 +623,13 @@
       "teamFile": "teams/blackburnrovers_ing.ban",
       "fields": {
         "manager": {
-          "value": "Tony Mowbray",
+          "value": "Damien Johnson",
           "sourceUrl": "https://www.365scores.com/football/team/blackburn-rovers-112/squad",
-          "sourcePublishedAt": "2026-11-23T15:53:31.435106+00:00",
+          "sourcePublishedAt": "2026-12-09T14:24:44.674218+00:00",
           "sourceLevel": "365scores-squad-staff",
           "sourceRole": "Coach",
-          "sourceId": 47934,
-          "recordedAt": "2026-11-23"
+          "sourceId": 232675,
+          "recordedAt": "2026-12-09"
         }
       }
     },
@@ -2412,6 +2412,20 @@
       }
     },
     {
+      "teamFile": "teams/lokomotiv_rus.ban",
+      "fields": {
+        "manager": {
+          "value": "Sergey Ovchinnikov",
+          "sourceUrl": "https://www.365scores.com/football/team/lokomotiv-moscow-1081/squad",
+          "sourcePublishedAt": "2026-12-09T14:24:45.992303+00:00",
+          "sourceLevel": "365scores-squad-staff",
+          "sourceRole": "Coach",
+          "sourceId": 271813,
+          "recordedAt": "2026-12-09"
+        }
+      }
+    },
+    {
       "teamFile": "teams/lokoplovdiv_bul.ban",
       "fields": {
         "manager": {
@@ -2639,13 +2653,13 @@
       "teamFile": "teams/miirassol_sp.ban",
       "fields": {
         "manager": {
-          "value": "Rafael Guanaes",
+          "value": "Mozart",
           "sourceUrl": "https://www.365scores.com/football/team/mirassol-1269/squad",
-          "sourcePublishedAt": "2026-11-23T15:53:32.987730+00:00",
+          "sourcePublishedAt": "2026-12-09T14:24:46.652647+00:00",
           "sourceLevel": "365scores-squad-staff",
           "sourceRole": "Coach",
-          "sourceId": 113939,
-          "recordedAt": "2026-11-23"
+          "sourceId": 81296,
+          "recordedAt": "2026-12-09"
         }
       }
     },
@@ -3325,13 +3339,13 @@
       "teamFile": "teams/rennes_fr.ban",
       "fields": {
         "manager": {
-          "value": "Franck Haise",
+          "value": "Sébastien Tambouret",
           "sourceUrl": "https://www.365scores.com/football/team/rennes-477/squad",
-          "sourcePublishedAt": "2026-11-23T15:53:32.237071+00:00",
+          "sourcePublishedAt": "2026-12-09T14:24:45.622879+00:00",
           "sourceLevel": "365scores-squad-staff",
           "sourceRole": "Coach",
-          "sourceId": 79895,
-          "recordedAt": "2026-11-23"
+          "sourceId": 189312,
+          "recordedAt": "2026-12-09"
         }
       }
     },
@@ -3444,6 +3458,20 @@
           "sourceRole": "Coach",
           "sourceId": 144549,
           "recordedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "teamFile": "teams/saobernardo_sp.ban",
+      "fields": {
+        "manager": {
+          "value": "Cauan de Almeida",
+          "sourceUrl": "https://www.365scores.com/football/team/sao-bernardo-10253/squad",
+          "sourcePublishedAt": "2026-12-09T14:24:49.710995+00:00",
+          "sourceLevel": "365scores-squad-staff",
+          "sourceRole": "Coach",
+          "sourceId": 148834,
+          "recordedAt": "2026-12-09"
         }
       }
     },
@@ -4081,13 +4109,13 @@
       "teamFile": "teams/vitoriaguimaraes_por.ban",
       "fields": {
         "manager": {
-          "value": "Tiago Margarido",
+          "value": "Álvaro Pacheco",
           "sourceUrl": "https://www.365scores.com/football/team/guimaraes-889/squad",
-          "sourcePublishedAt": "2026-11-23T15:53:32.453261+00:00",
+          "sourcePublishedAt": "2026-12-09T14:24:45.959609+00:00",
           "sourceLevel": "365scores-squad-staff",
           "sourceRole": "Coach",
-          "sourceId": 156751,
-          "recordedAt": "2026-11-23"
+          "sourceId": 100398,
+          "recordedAt": "2026-12-09"
         }
       }
     },
