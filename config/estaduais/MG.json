@@ -7,7 +7,7 @@
   "teams": [
     "americamg_bra",
     "athleticclub_mg",
-    "atleticomg_bra",
+    "atleticomineiro_bra",
     "betimfutebol_bra",
     "cruzeiro_bra",
     "ecdemocrata_mg",
@@ -37,7 +37,7 @@
     "legs": 1,
     "groups": [
       [
-        "atleticomg_bra",
+        "atleticomineiro_bra",
         "urt_bra",
         "uberlandia_ec",
         "ecdemocrata_mg"

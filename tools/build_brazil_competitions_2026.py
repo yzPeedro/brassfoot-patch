@@ -8,6 +8,8 @@ import re
 import unicodedata
 from pathlib import Path
 
+from tools.club_twins import canonical
+
 ROOT = Path(__file__).resolve().parents[1]
 SOURCES = ROOT / "data" / "private" / "competitions-sources" / "cbf-2026"
 OUTPUT = ROOT / "config" / "competitions" / "brasil-2026.json"
@@ -37,6 +39,10 @@ def sha256(path: Path) -> str:
 
 
 def match_file(name: str, uf: str, teams: list[dict]) -> str | None:
+    return canonical(_match_file(name, uf, teams))
+
+
+def _match_file(name: str, uf: str, teams: list[dict]) -> str | None:
     if (name, uf) in MANUAL_FILES:
         return MANUAL_FILES[(name, uf)]
     exact = [t for t in teams if t["uf"] == uf and norm(t["e"]) == norm(name)]
@@ -190,7 +196,7 @@ def copa_participants(teams: list[dict], ranking: list[dict], created: dict[str,
         short = words[0]
         for size in range(1, len(words)):
             candidate = " ".join(words[:size])
-            file = match_file(candidate, state, teams) or created.get(f"{norm(candidate)}|{state}")
+            file = match_file(candidate, state, teams) or canonical(created.get(f"{norm(candidate)}|{state}"))
             if file:
                 short = candidate
                 break

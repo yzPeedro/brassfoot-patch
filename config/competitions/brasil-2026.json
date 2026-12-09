@@ -465,7 +465,7 @@
     "state": "MG",
     "origin": "Brasileiro Série A",
     "criterion": 1,
-    "file": "atleticomg_bra",
+    "file": "atleticomineiro_bra",
     "rnc": 4
    },
    {
@@ -501,7 +501,7 @@
     "state": "PR",
     "origin": "Brasileiro Série A",
     "criterion": 1,
-    "file": "atleticopr_bra",
+    "file": "athleticoparanaense_bra",
     "rnc": 8
    },
    {
@@ -915,7 +915,7 @@
     "state": "GO",
     "origin": "Estadual",
     "criterion": 3,
-    "file": "atleticogo_bra",
+    "file": "atleticogoianiense_bra",
     "rnc": 18
    },
    {
@@ -1597,7 +1597,7 @@
     "name": "Atlético",
     "state": "MG",
     "points": 13696,
-    "file": "atleticomg_bra"
+    "file": "atleticomineiro_bra"
    },
    {
     "position": 5,
@@ -1625,7 +1625,7 @@
     "name": "Athletico",
     "state": "PR",
     "points": 12656,
-    "file": "atleticopr_bra"
+    "file": "athleticoparanaense_bra"
    },
    {
     "position": 9,
@@ -1695,7 +1695,7 @@
     "name": "Atlético",
     "state": "GO",
     "points": 7476,
-    "file": "atleticogo_bra"
+    "file": "atleticogoianiense_bra"
    },
    {
     "position": 19,
