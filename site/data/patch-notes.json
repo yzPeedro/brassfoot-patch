@@ -1,7 +1,25 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T11:27:51-03:00",
+  "updatedAt": "2026-12-09T13:45:00-03:00",
   "entries": [
+    {
+      "id": "patch-2026-6-35",
+      "version": "2026.6.35",
+      "date": "2026-12-09T13:45:00-03:00",
+      "title": "Estadual com o Atlético escolhido e hub 1.4.6",
+      "kind": "patch",
+      "summary": "Corrige o estadual de quem escolhe Atlético-MG, Athletico-PR ou Atlético-GO, renomeia o Brasil de Pelotas, compila a Temporada 2026 para Java 7 e traz o hub 1.4.6 com erros mais claros.",
+      "changes": [
+        "Mineiro, Paranaense, Goiano, Copa Verde, Copa do Brasil e Sul-Americana usam o clube que o jogador escolhe.",
+        "Clubes antigos duplicados saem das carreiras novas.",
+        "Grêmio Esportivo Brasil passa a se chamar Brasil de Pelotas.",
+        "Temporada 2026 compilada para Java 7.",
+        "Hub 1.4.6 com código do erro, detalhes técnicos e causas novas.",
+        "Pix com mensagem e identificador novos.",
+        "Elencos, ligas, escudos, camisas e campo animado permanecem iguais."
+      ],
+      "url": "https://github.com/yzPeedro/brassfoot-patch/releases/tag/v2026.6.35"
+    },
     {
       "id": "patch-2026-6-34",
       "version": "2026.6.34",

@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "productName": "Brasfoot Mega Patch",
   "PATCH_YEAR": 2026,
-  "version": "2026.6.34",
+  "version": "2026.6.35",
   "channel": "stable",
-  "releaseNotes": "Registra três transferências, adiciona nove jogadores, retira um e atualiza 20 idades e seis técnicos.",
+  "releaseNotes": "Corrige o estadual de quem escolhe Atlético-MG, Athletico-PR ou Atlético-GO, renomeia o Brasil de Pelotas, compila a Temporada 2026 para Java 7 e traz o hub 1.4.6 com erros mais claros.",
   "repository": "yzPeedro/brassfoot-patch",
   "siteUrl": "https://yzpeedro.github.io/brassfoot-patch/",
   "platforms": [

@@ -66,14 +66,14 @@ assert.ok(!/window\.open|fetch\(|XMLHttpRequest|sendBeacon/.test(js),'Pix cannot
 const match=js.match(/const PIX = '([^']+)'/);
 assert.ok(match,'missing canonical Pix payload');
 const payload=match[1];
-assert.ok(payload.endsWith('630482B0'),'unexpected Pix ending');
+assert.ok(payload.endsWith('63041A07'),'unexpected Pix ending');
 assert.equal(payload.includes('540'),false,'Pix must not define a fixed donation value');
 const crc16=(bytes)=>{
   let crc=0xffff;
   for(const byte of bytes){crc^=byte<<8;for(let j=0;j<8;j++)crc=(crc&0x8000)?((crc<<1)^0x1021)&0xffff:(crc<<1)&0xffff;}
   return crc;
 };
-assert.equal(crc16(Buffer.from(payload.slice(0,-4),'utf8')).toString(16).toUpperCase().padStart(4,'0'),'82B0');
+assert.equal(crc16(Buffer.from(payload.slice(0,-4),'utf8')).toString(16).toUpperCase().padStart(4,'0'),'1A07');
 const qr=js.match(/const QR_BITS = '([^']+)'/);
 assert.ok(qr);
 const packed=Buffer.from(qr[1],'base64');
