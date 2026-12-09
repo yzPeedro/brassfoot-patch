@@ -7,6 +7,7 @@ from pathlib import Path
 import shutil
 
 from tools.build_inplace_bundle import match_ops
+from tools.java_compat import require_java7
 from tools.bundle_limits import check_bundle
 from tools.recipe_chain import fit_chain
 
@@ -93,6 +94,8 @@ def build(args: argparse.Namespace) -> dict:
     original_sha, patch_sha, full_sha, live_sha = sha(original), sha(patch), sha(full), sha(live)
     if len({original_sha, patch_sha, full_sha, live_sha}) != 4:
         raise ValueError("component executables must be distinct")
+    for label, body in (("patch executable", patch), ("full executable", full), ("live executable", live)):
+        require_java7(body, label)
 
     patches = output / "patches"
     main_path = patches / (EXECUTABLE + ".json")

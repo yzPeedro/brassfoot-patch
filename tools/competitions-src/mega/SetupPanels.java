@@ -29,6 +29,7 @@ public final class SetupPanels {
     }
 
     public static void filterCountries() {
+        retireSuperseded();
         try {
             ArrayList options = c.a.SR.bF;
             if (options == null) return;
@@ -44,6 +45,18 @@ public final class SetupPanels {
             }
         } catch (Throwable error) {
             System.err.println("[SetupPanels] filtro de paises: " + error);
+        }
+    }
+
+    private static void retireSuperseded() {
+        try {
+            ArrayList teams = c.a.SR.bC;
+            if (teams == null) return;
+            for (int i = teams.size() - 1; i >= 0; i--) {
+                if (best.CompBrasil2026.superseded(((e.t) teams.get(i)).getFileRef())) teams.remove(i);
+            }
+        } catch (Throwable error) {
+            System.err.println("[SetupPanels] clubes substituidos: " + error);
         }
     }
 

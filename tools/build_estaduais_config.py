@@ -7,6 +7,7 @@ import re
 from pathlib import Path
 
 from tools.build_brazil_competitions_2026 import load_teams, norm
+from tools.club_twins import canonical
 
 ROOT = Path(__file__).resolve().parents[1]
 OUTPUT = ROOT / "config" / "estaduais"
@@ -70,6 +71,10 @@ def by_core(option: str, uf: str, teams: list[dict]) -> str | None:
 
 
 def resolve(name: str, uf: str, teams: list[dict], created: dict, known: dict, aliases: dict) -> str | None:
+    return canonical(_resolve(name, uf, teams, created, known, aliases))
+
+
+def _resolve(name: str, uf: str, teams: list[dict], created: dict, known: dict, aliases: dict) -> str | None:
     if f"{uf}|{name}" in aliases:
         return aliases[f"{uf}|{name}"]
     for option in candidates(name):

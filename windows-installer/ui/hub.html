@@ -231,6 +231,10 @@ h1{font-size:25px;letter-spacing:-.03em;line-height:1.15;margin:0 0 6px}
 .banner.warn svg{color:var(--warn)}
 .available{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:-6px 0 16px;font-size:12.5px;color:var(--muted)}
 .modal.wide{width:min(620px,calc(100% - 40px))}
+.modal .tech{margin-top:12px;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
+.modal .tech summary{cursor:pointer;padding:9px 12px;font-size:12.5px;font-weight:600;color:var(--muted);list-style:none}
+.modal .tech summary::-webkit-details-marker{display:none}
+.modal .tech pre{margin:0;padding:0 12px 10px;max-height:160px;overflow:auto;font:500 11.5px var(--mono);color:var(--ink-2);white-space:pre-wrap;word-break:break-all;user-select:text}
 .notes{max-height:min(52vh,420px);overflow:auto;padding:4px 14px 4px 2px;margin:6px 0 0;color:var(--ink-2);font-size:13.5px;user-select:text}
 .notes h4{margin:14px 0 6px;font-size:15px;color:var(--ink)}
 .notes h5{margin:12px 0 4px;font-size:13.5px;color:var(--ink)}
@@ -530,12 +534,27 @@ h1{font-size:25px;letter-spacing:-.03em;line-height:1.15;margin:0 0 6px}
       const element = document.createElement('button');
       element.className = 'btn ' + (button.primary ? 'primary' : 'ghost');
       element.textContent = button.label;
-      element.addEventListener('click', () => { closeModal(); button.action?.(); });
+      element.addEventListener('click', () => { if (!button.keep) closeModal(); button.action?.(); });
       actions.append(element);
     });
     box.querySelectorAll('[data-url]').forEach(link => link.addEventListener('click', () => call('hubOpenExternal', link.dataset.url)));
     $('overlay').classList.add('show');
     actions.lastChild?.focus();
+  }
+  function showError(event) {
+    const info = state.info || {};
+    const report = [
+      (event.code ? event.code + ' — ' : '') + (event.title || ''),
+      event.reason || '',
+      event.detail ? 'Detalhes técnicos: ' + event.detail : '',
+      'Hub ' + (info.hubVersion || '') + ' · patch instalado ' + (state.game?.version || 'nenhum') + ' · pacote ' + (info.bundleVersion || state.feed?.patchVersion || ''),
+      event.log ? 'Registro: ' + event.log : ''
+    ].filter(Boolean).join('\n');
+    const tech = event.detail || event.log ? '<details class="tech"><summary>Detalhes técnicos</summary><pre>' + escape(report) + '</pre></details>' : '';
+    modal('error', (event.code ? '<div class="meta">Código ' + escape(event.code) + '</div>' : '') + '<h3>' + escape(event.title) + '</h3><p>' + escape(event.reason) + '</p><p>' + escape(event.action) + '</p>' + tech, [
+      {label: 'Copiar detalhes', keep: true, action: () => call('hubCopyText', report).then(ok => toast(ok ? 'Detalhes copiados. Cole na mensagem de suporte.' : 'Não foi possível copiar.')).catch(() => toast('Não foi possível copiar.'))},
+      {label: 'Entendi', primary: true}
+    ]);
   }
   function closeModal() { $('overlay').classList.remove('show'); }
   $('overlay').addEventListener('click', event => { if (event.target === $('overlay') && !state.busy) closeModal(); });
@@ -1017,7 +1036,7 @@ h1{font-size:25px;letter-spacing:-.03em;line-height:1.15;margin:0 0 6px}
     }
     if (event.type === 'error') {
       setBusy('');
-      modal('error', '<h3>' + escape(event.title) + '</h3><p>' + escape(event.reason) + '</p><p>' + escape(event.action) + '</p>', [{label: 'Entendi', primary: true}]);
+      showError(event);
       return;
     }
     if (event.type === 'done') {

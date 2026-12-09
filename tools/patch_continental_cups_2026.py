@@ -17,6 +17,8 @@ import subprocess
 import tempfile
 import zipfile
 
+from tools.java_compat import JAVAC_RELEASE
+
 
 ROOT = Path(__file__).resolve().parents[1]
 CONFIG = ROOT / "config" / "continental-cups-2026.json"
@@ -254,7 +256,7 @@ def build(source: Path, destination: Path, java: str, javac: str, upgrade: bool 
         helper = work / "best" / "CupParticipants2026.java"
         helper.parent.mkdir()
         helper.write_text(helper_source(config), encoding="utf-8")
-        run([javac, "--release", "8", "-encoding", "UTF-8", "-cp", source,
+        run([javac, "--release", JAVAC_RELEASE, "-encoding", "UTF-8", "-cp", source,
              "-d", classes, helper])
         exports = ["--add-exports", "java.base/jdk.internal.org.objectweb.asm=ALL-UNNAMED",
                    "--add-exports", "java.base/jdk.internal.org.objectweb.asm.tree=ALL-UNNAMED"]

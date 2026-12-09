@@ -15,6 +15,8 @@ import subprocess
 import tempfile
 import zipfile
 
+from tools.java_compat import JAVAC_RELEASE
+
 if __package__:
     from .patch_official_career_year import ClassFile, ParseError
 else:
@@ -109,9 +111,9 @@ def build(source: Path, destination: Path, java: str, javac: str) -> dict:
         transformer = work / "transformer"
         templates.mkdir()
         transformer.mkdir()
-        run([javac, "--release", "8", "-cp", source, "-d", templates,
+        run([javac, "--release", JAVAC_RELEASE, "-cp", source, "-d", templates,
              sources / "f" / "q.java", sources / "a" / "ia.java"])
-        run([javac, "--release", "8", "-cp", source, "-d", templates,
+        run([javac, "--release", JAVAC_RELEASE, "-cp", source, "-d", templates,
              sources / "best" / "f.java"])
         exports = [
             "--add-exports", "java.base/jdk.internal.org.objectweb.asm=ALL-UNNAMED",

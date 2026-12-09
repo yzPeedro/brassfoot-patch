@@ -73,6 +73,8 @@ var (
 	globalAlloc        = k32.NewProc("GlobalAlloc")
 	globalLock         = k32.NewProc("GlobalLock")
 	globalUnlock       = k32.NewProc("GlobalUnlock")
+	globalFree         = k32.NewProc("GlobalFree")
+	moveMemory         = k32.NewProc("RtlMoveMemory")
 	dwmSetAttribute    = dwm.NewProc("DwmSetWindowAttribute")
 	dwmExtendFrame     = dwm.NewProc("DwmExtendFrameIntoClientArea")
 	setDpiAwarenessCtx = u32.NewProc("SetProcessDpiAwarenessContext")
@@ -123,7 +125,7 @@ func hubCurrentGame() string {
 func hubFail(operation string, err error) {
 	d := diagnose(err)
 	recordDiagnostic(d)
-	hubEmit(map[string]any{"type": "error", "operation": operation, "code": d.Code, "title": d.Title, "reason": d.Reason, "action": d.Action})
+	hubEmit(map[string]any{"type": "error", "operation": operation, "code": d.Code, "title": d.Title, "reason": d.Reason, "action": d.Action, "detail": d.Detail, "log": diagnosticLogDir()})
 }
 
 func hubRefresh() {
@@ -134,7 +136,7 @@ func hubRefresh() {
 		if game != "" && len(manifest.Files) == 0 {
 			if resolved, _, err := validGame(game); err != nil {
 				d := diagnose(err)
-				state["error"] = map[string]string{"title": d.Title, "reason": d.Reason, "action": d.Action}
+				state["error"] = map[string]string{"code": d.Code, "title": d.Title, "reason": d.Reason, "action": d.Action, "detail": d.Detail}
 			} else {
 				state["valid"] = true
 				state["game"] = resolved
@@ -144,7 +146,7 @@ func hubRefresh() {
 			current, err := detectState(manifest, game)
 			if err != nil {
 				d := diagnose(err)
-				state["error"] = map[string]string{"title": d.Title, "reason": d.Reason, "action": d.Action}
+				state["error"] = map[string]string{"code": d.Code, "title": d.Title, "reason": d.Reason, "action": d.Action, "detail": d.Detail}
 			} else {
 				state["valid"] = true
 				state["game"] = current.Game
@@ -656,7 +658,15 @@ func hubOpenLink(kind string) {
 }
 
 func hubCopyPix() bool {
-	text, err := syscall.UTF16FromString(pixPayload)
+	return copyText(pixPayload)
+}
+
+func hubCopyText(value string) bool {
+	return copyText(value)
+}
+
+func copyText(value string) bool {
+	text, err := syscall.UTF16FromString(value)
 	if err != nil {
 		return false
 	}
@@ -672,12 +682,16 @@ func hubCopyPix() bool {
 	}
 	pointer, _, _ := globalLock.Call(memory)
 	if pointer == 0 {
+		globalFree.Call(memory)
 		return false
 	}
-	copy(unsafe.Slice((*uint16)(unsafe.Pointer(pointer)), len(text)), text)
+	moveMemory.Call(pointer, uintptr(unsafe.Pointer(&text[0])), size)
 	globalUnlock.Call(memory)
-	result, _, _ := setClipboardData.Call(cfUnicodeText, memory)
-	return result != 0
+	if result, _, _ := setClipboardData.Call(cfUnicodeText, memory); result == 0 {
+		globalFree.Call(memory)
+		return false
+	}
+	return true
 }
 
 func hubWindowProcedure(window uintptr, message uint32, w, l uintptr) uintptr {
@@ -794,6 +808,7 @@ func runHub() bool {
 		"hubLaunchGame":      hubLaunchGame,
 		"hubOpenLink":        hubOpenLink,
 		"hubCopyPix":         hubCopyPix,
+		"hubCopyText":        hubCopyText,
 		"hubFeed":            func() map[string]any { return hubFeedInfo(false) },
 		"hubFeedNow":         hubFeedNow,
 		"hubLiveStats":       hubLiveStats,
