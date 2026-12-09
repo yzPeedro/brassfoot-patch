@@ -34,6 +34,7 @@ class ClubTwinsTests(unittest.TestCase):
         self.assertEqual(twins.get("atleticomg_bra"), "atleticomineiro_bra")
         self.assertEqual(twins.get("atleticopr_bra"), "athleticoparanaense_bra")
         self.assertEqual(twins.get("atleticogo_bra"), "atleticogoianiense_bra")
+        self.assertEqual(twins.get("brasilpelotas_bra"), "gremioesportivobrasil_bra")
         self.assertEqual(canonical("flamengo_bra"), "flamengo_bra")
         self.assertIsNone(canonical(None))
 

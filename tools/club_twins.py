@@ -9,6 +9,7 @@ ROOT = Path(__file__).resolve().parents[1]
 WORLD = ROOT / "config" / "super-update-world-2026.json"
 MIN_PLAYERS = 8
 MIN_SHARED = 0.8
+MANUAL = {"brasilpelotas_bra": "gremioesportivobrasil_bra"}
 
 
 def _file(path: str) -> str:
@@ -34,9 +35,8 @@ def find_superseded(clubs: dict) -> dict[str, str]:
 
 @lru_cache(maxsize=1)
 def superseded() -> dict[str, str]:
-    if not WORLD.exists():
-        return {}
-    return find_superseded(json.loads(WORLD.read_text(encoding="utf-8"))["clubs"])
+    found = find_superseded(json.loads(WORLD.read_text(encoding="utf-8"))["clubs"]) if WORLD.exists() else {}
+    return {**found, **MANUAL}
 
 
 def canonical(file: str | None) -> str | None:

@@ -52,6 +52,13 @@ public final class CompBrasil2026 {
         return country != null && country.jc() == BRAZIL;
     }
 
+    public static boolean superseded(String file) {
+        for (int k = 0; k < CompBrasil2026Data.SUPERSEDED.length; k++) {
+            if (CompBrasil2026Data.SUPERSEDED[k].equals(file)) return true;
+        }
+        return false;
+    }
+
     public static ArrayList serieD(int n) {
         if (busy || n != SERIE_D_TEAMS || a.SR == null) return null;
         try {

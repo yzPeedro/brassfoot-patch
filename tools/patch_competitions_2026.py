@@ -10,6 +10,7 @@ import zipfile
 from pathlib import Path
 
 from tools import estaduais_data
+from tools.club_twins import superseded
 from tools.java_compat import JAVAC_RELEASE
 from tools.patch_continental_cups_2026 import write_executable
 
@@ -85,6 +86,7 @@ def data_source(config: dict) -> str:
     playoff_country = ",".join(str(r[0]) for r in playoff_rows)
     playoff_division = ",".join(str(r[1]) for r in playoff_rows)
     playoff_type = ",".join(java_string(r[2]) for r in playoff_rows)
+    superseded_files = ",".join(java_string(f) for f in sorted(superseded()))
     goal_difference = ",".join(str(c["country"]) for c in countries
                                if c.get("tiebreakers", [None, None])[1:2] == ["goalDifference"])
     country_divisions = ",\n".join(
@@ -106,7 +108,8 @@ def data_source(config: dict) -> str:
             f"    static final int[] PLAYOFF_COUNTRY = {{{playoff_country}}};\n\n"
             f"    static final int[] PLAYOFF_DIVISION = {{{playoff_division}}};\n\n"
             f"    static final String[] PLAYOFF_TYPE = {{{playoff_type}}};\n\n"
-            f"    static final int[] GOAL_DIFFERENCE_FIRST = {{{goal_difference}}};\n}}\n")
+            f"    static final int[] GOAL_DIFFERENCE_FIRST = {{{goal_difference}}};\n\n"
+            f"    static final String[] SUPERSEDED = {{{superseded_files}}};\n}}\n")
 
 
 def build_cfg(source_cfg: Path, output_cfg: Path, java: str, work: Path) -> str:
