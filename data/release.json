@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "status": "published",
-  "publishedVersion": "2026.6.34",
-  "publishedAt": "2026-12-09T14:40:52.930676+00:00",
-  "assetName": "Brasfoot-Mega-Patch-2026.6.34-windows-x64.exe",
+  "publishedVersion": "2026.6.35",
+  "publishedAt": "2026-12-09T17:09:36.246679+00:00",
+  "assetName": "Brasfoot-Mega-Patch-2026.6.35-windows-x64.exe",
   "downloadUrl": "https://github.com/yzPeedro/brassfoot-patch/releases/latest/download/Brasfoot-Mega-Patch-windows-x64.exe",
-  "fileSizeBytes": 7409152,
-  "sha256": "003a64fb2069cfdbeedd93708fde5a5cfa90cb4eb4d4429160658710c7200282",
+  "fileSizeBytes": 7414784,
+  "sha256": "ee956b2894d3b12439d40bb0f39a0473caa6bc26922f8d008c5607c68ebd5806",
   "competitionSeason": 2026,
   "editionStatus": "stable",
   "compatibilityVerifiedInGame": false,
   "gameplayVerified": false,
-  "releaseNotes": "Registra três transferências, adiciona nove jogadores, retira um e atualiza 20 idades e seis técnicos."
+  "releaseNotes": "Corrige o estadual de quem escolhe Atlético-MG, Athletico-PR ou Atlético-GO, renomeia o Brasil de Pelotas, compila a Temporada 2026 para Java 7 e traz o hub 1.4.6 com erros mais claros."
 }

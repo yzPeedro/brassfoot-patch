@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "2026.6.34",
+  "version": "2026.6.35",
   "date": "2026-12-09",
   "counts": {
     "unsourcedSquadsPreserved": 878,
@@ -5031,7 +5031,7 @@
     },
     {
       "teamFile": "teams/gremioesportivobrasil_bra.ban",
-      "club": "Grêmio Esportivo Brasil",
+      "club": "Brasil de Pelotas",
       "countryCode": 29,
       "sourceUrl": "https://www.365scores.com/football/team/brasil-pelotas-(rs)-18755/squad",
       "observedAt": "2026-11-02T22:30:46+00:00",
