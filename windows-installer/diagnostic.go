@@ -20,12 +20,19 @@ func (d Diagnostic) Full() string {
 }
 
 // Keep detailed errors available after closing the small installer window.
-func recordDiagnostic(d Diagnostic) {
+func diagnosticLogDir() string {
 	root, err := backupRoot()
 	if err != nil {
+		return ""
+	}
+	return filepath.Join(filepath.Dir(root), "logs")
+}
+
+func recordDiagnostic(d Diagnostic) {
+	logs := diagnosticLogDir()
+	if logs == "" {
 		return
 	}
-	logs := filepath.Join(filepath.Dir(root), "logs")
 	if err := os.MkdirAll(logs, 0700); err != nil {
 		return
 	}
@@ -63,6 +70,14 @@ func diagnose(err error) Diagnostic {
 			"Arquivo: " + unknown.Relative + "\nSHA-256 encontrado: " + unknown.Actual + "\nSHA-256 aceitos: \n" + expected}
 	}
 	lower := strings.ToLower(raw)
+	inUse := fileInUse(err) || strings.Contains(lower, "sendo usado por outro processo") || strings.Contains(lower, "being used by another process") || strings.Contains(lower, "bloqueou uma parte do arquivo") || strings.Contains(lower, "locked a portion of the file")
+	if inUse && !strings.Contains(lower, "rollback incompleto") {
+		reason := "Outro programa está usando um arquivo do Brasfoot. Costuma ser o próprio jogo (inclusive um Java que ficou aberto em segundo plano), o antivírus examinando a pasta ou a sincronização do OneDrive."
+		if strings.Contains(lower, "originais restaurados") {
+			reason += " A instalação foi desfeita e os arquivos originais foram restaurados."
+		}
+		return Diagnostic{"BF-114", "Um arquivo do jogo está em uso", reason, "Feche o Brasfoot e confira no Gerenciador de Tarefas se não sobrou nenhum Java aberto. Espere um minuto para o antivírus terminar a verificação e tente de novo. Se a pasta do jogo estiver no OneDrive, pause a sincronização durante a instalação.", raw}
+	}
 	switch {
 	case strings.Contains(lower, "sem conexão") || strings.Contains(lower, "o github respondeu"):
 		return Diagnostic{"BF-120", "Sem conexão com o GitHub", "O hub não conseguiu baixar a versão mais recente do patch.", "Confira a internet e tente de novo. Você ainda pode jogar e restaurar backups sem conexão.", raw}
@@ -78,11 +93,15 @@ func diagnose(err error) Diagnostic {
 		return Diagnostic{"BF-113", "Não foi possível preparar um arquivo do patch", "As instruções de atualização de um arquivo não se aplicaram à versão encontrada no seu jogo. Nenhum arquivo foi alterado.", "Atualize o hub e tente de novo. Se o erro continuar, envie os detalhes deste diagnóstico.", raw}
 	case strings.Contains(lower, "não encontrei teams") || strings.Contains(lower, "estrutura de equipes"):
 		return Diagnostic{"BF-103", "Estrutura de equipes não reconhecida", "A pasta teams não existe ou não contém arquivos .ban válidos suficientes.", "Verifique se escolheu o Brasfoot 2022-2023, e não uma pasta de saves, Downloads ou outro jogo.", raw}
+	case strings.Contains(lower, "cópia original"):
+		return Diagnostic{"BF-116", "O hub não tem a cópia original deste arquivo", "Para trocar ou remover este componente, o hub precisa do arquivo original do Brasfoot, e ele não foi guardado neste computador. Isso acontece quando o jogo já tinha recebido o patch por outro instalador ou foi copiado de outro computador.", "Restaure um backup em Backups ou reinstale o Brasfoot original e instale o patch de novo. Seus saves permanecem intactos.", raw}
+	case strings.Contains(lower, "brasfoot ausente"):
+		return Diagnostic{"BF-115", "Falta um arquivo do Brasfoot", "Um arquivo que faz parte da instalação original do jogo não está na pasta escolhida.", "Confira se escolheu a pasta certa do jogo. Se o arquivo foi apagado, reinstale o Brasfoot original e tente de novo. Seus saves permanecem intactos.", raw}
 	case strings.Contains(lower, "arquivo ausente") || strings.Contains(lower, "arquivo não encontrado na instalação"):
 		return Diagnostic{"BF-105", "Faltam arquivos do clube no seu Brasfoot", "Um dos clubes de 2026 não existe na pasta teams ou não pode ser lido.", "Confirme que o Brasfoot foi instalado corretamente. Não copie arquivos aleatórios de outras versões.", raw}
 	case strings.Contains(lower, "pacote") || strings.Contains(lower, "manifest") || strings.Contains(lower, "hash corrompido"):
 		return Diagnostic{"BF-106", "Pacote de elencos inválido", "A verificação de integridade do pacote da versão falhou.", "Abra o hub de novo para baixar a versão mais recente. Não altere manualmente os arquivos.", raw}
-	case strings.Contains(lower, "permission") || strings.Contains(lower, "permissão") || strings.Contains(lower, "access is denied") || errors.Is(err, os.ErrPermission):
+	case strings.Contains(lower, "permission") || strings.Contains(lower, "permissão") || strings.Contains(lower, "access is denied") || strings.Contains(lower, "acesso negado") || errors.Is(err, os.ErrPermission):
 		return Diagnostic{"BF-107", "Sem permissão para atualizar os arquivos", "O Windows negou o acesso a um arquivo ou pasta necessária para a instalação.", "Feche o Brasfoot. Verifique a permissão de gravação da pasta do jogo; se necessário, execute o instalador como administrador.", raw}
 	case strings.Contains(lower, "rollback incompleto"):
 		return Diagnostic{"BF-109", "Restauração automática incompleta", "Uma falha ocorreu e não foi possível restaurar todos os arquivos de equipes.", "Não abra o Brasfoot ainda. Preserve a pasta de backups mostrada no diagnóstico e restaure os arquivos com segurança.", raw}
@@ -93,7 +112,7 @@ func diagnose(err error) Diagnostic {
 	case strings.Contains(lower, "espaço insuficiente"):
 		return Diagnostic{"BF-111", "Pouco espaço em disco", "Não há espaço suficiente para cópias de segurança e substituição segura.", "Libere espaço na unidade do Brasfoot e na unidade de backups do Windows.", raw}
 	default:
-		return Diagnostic{"BF-199", "Não foi possível concluir a instalação", "Uma verificação de segurança impediu a alteração ou ocorreu uma falha inesperada.", "Confirme que o jogo está fechado e examine os detalhes. Não tente forçar o patch em arquivos desconhecidos.", raw}
+		return Diagnostic{"BF-199", "Não foi possível concluir a operação", "O hub encontrou uma falha que ainda não sabe explicar.", "Feche o Brasfoot e tente de novo. Se continuar, clique em Copiar detalhes e envie o texto pelo GitHub do projeto.", raw}
 	}
 }
 
