@@ -1981,13 +1981,13 @@
       "teamFile": "teams/inter_and.ban",
       "fields": {
         "manager": {
-          "value": "Felip Ortiz",
+          "value": "Xavier Molist",
           "sourceUrl": "https://www.365scores.com/football/team/inter-escaldes-6913/squad",
-          "sourcePublishedAt": "2026-11-23T15:53:34.132128+00:00",
+          "sourcePublishedAt": "2026-12-10T14:52:05.548458+00:00",
           "sourceLevel": "365scores-squad-staff",
           "sourceRole": "Coach",
-          "sourceId": 176373,
-          "recordedAt": "2026-11-23"
+          "sourceId": 274906,
+          "recordedAt": "2026-12-10"
         }
       }
     },
@@ -2891,13 +2891,13 @@
       "teamFile": "teams/nsmura_elv.ban",
       "fields": {
         "manager": {
-          "value": "Mitja Mörec",
+          "value": "Sandro Bloudek",
           "sourceUrl": "https://www.365scores.com/football/team/mura-05-8487/squad",
-          "sourcePublishedAt": "2026-11-23T15:53:34.249453+00:00",
+          "sourcePublishedAt": "2026-12-10T14:52:05.852944+00:00",
           "sourceLevel": "365scores-squad-staff",
           "sourceRole": "Coach",
-          "sourceId": 218173,
-          "recordedAt": "2026-11-23"
+          "sourceId": 274771,
+          "recordedAt": "2026-12-10"
         }
       }
     },
@@ -3325,13 +3325,13 @@
       "teamFile": "teams/remo.ban",
       "fields": {
         "manager": {
-          "value": "Thiago Carpini",
+          "value": "Eduardo Baptista",
           "sourceUrl": "https://www.365scores.com/football/team/remo-7383/squad",
-          "sourcePublishedAt": "2026-11-23T15:53:34.205893+00:00",
+          "sourcePublishedAt": "2026-12-10T14:52:05.673086+00:00",
           "sourceLevel": "365scores-squad-staff",
           "sourceRole": "Coach",
-          "sourceId": 70645,
-          "recordedAt": "2026-11-23"
+          "sourceId": 181709,
+          "recordedAt": "2026-12-10"
         }
       }
     },

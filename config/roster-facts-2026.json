@@ -2602,6 +2602,78 @@
       "teamFile": "teams/realoviedo_esp.ban",
       "action": "remove",
       "source": "docs/releases/v2026.6.34.md"
+    },
+    {
+      "version": "2026.6.36",
+      "date": "2026-12-10",
+      "player": "Raí",
+      "teamFile": "teams/crb_bra.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.36.md"
+    },
+    {
+      "version": "2026.6.36",
+      "date": "2026-12-10",
+      "player": "Raí",
+      "teamFile": "teams/sport.ban",
+      "action": "remove",
+      "source": "docs/releases/v2026.6.36.md"
+    },
+    {
+      "version": "2026.6.36",
+      "date": "2026-12-10",
+      "player": "Jeimes Almeida",
+      "teamFile": "teams/sumqayit_azb.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.36.md"
+    },
+    {
+      "version": "2026.6.36",
+      "date": "2026-12-10",
+      "player": "Marko Johansson",
+      "teamFile": "teams/sumqayit_azb.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.36.md"
+    },
+    {
+      "version": "2026.6.36",
+      "date": "2026-12-10",
+      "player": "Renan Santana",
+      "teamFile": "teams/sumqayit_azb.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.36.md"
+    },
+    {
+      "version": "2026.6.36",
+      "date": "2026-12-10",
+      "player": "Tiago Almeida",
+      "teamFile": "teams/sumqayit_azb.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.36.md"
+    },
+    {
+      "version": "2026.6.36",
+      "date": "2026-12-10",
+      "player": "Koen te",
+      "teamFile": "teams/vitesse_hol.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.36.md"
+    },
+    {
+      "version": "2026.6.36",
+      "date": "2026-12-10",
+      "player": "Luuk Wouters",
+      "teamFile": "teams/vitesse_hol.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.36.md"
+    },
+    {
+      "version": "2026.6.36",
+      "date": "2026-12-10",
+      "player": "Teun Bosch",
+      "teamFile": "teams/vitesse_hol.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.36.md"
     }
   ]
 }
