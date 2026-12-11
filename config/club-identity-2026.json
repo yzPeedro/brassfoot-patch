@@ -466,6 +466,20 @@
       }
     },
     {
+      "teamFile": "teams/avai_bra.ban",
+      "fields": {
+        "manager": {
+          "value": "Bernardo Franco",
+          "sourceUrl": "https://www.365scores.com/football/team/avai-1777/squad",
+          "sourcePublishedAt": "2026-12-11T14:09:13.311554+00:00",
+          "sourceLevel": "365scores-squad-staff",
+          "sourceRole": "Coach",
+          "sourceId": 118685,
+          "recordedAt": "2026-12-11"
+        }
+      }
+    },
+    {
       "teamFile": "teams/azalkmaar_hol.ban",
       "fields": {
         "manager": {
@@ -819,13 +833,13 @@
       "teamFile": "teams/bristolcity_ing.ban",
       "fields": {
         "manager": {
-          "value": "Michael Skubala",
+          "value": "Louis Carey",
           "sourceUrl": "https://www.365scores.com/football/team/bristol-city-6/squad",
-          "sourcePublishedAt": "2026-11-23T15:53:31.183263+00:00",
+          "sourcePublishedAt": "2026-12-11T14:09:10.891671+00:00",
           "sourceLevel": "365scores-squad-staff",
           "sourceRole": "Coach",
-          "sourceId": 126324,
-          "recordedAt": "2026-11-23"
+          "sourceId": 274933,
+          "recordedAt": "2026-12-11"
         }
       }
     },
@@ -2345,13 +2359,13 @@
       "teamFile": "teams/liepaja_let.ban",
       "fields": {
         "manager": {
-          "value": "Jānis Goba",
+          "value": "Kakhaber Tskhadadze",
           "sourceUrl": "https://www.365scores.com/football/team/fk-liepaja-22826/squad",
-          "sourcePublishedAt": "2026-11-23T15:53:34.909988+00:00",
+          "sourcePublishedAt": "2026-12-11T14:09:15.533658+00:00",
           "sourceLevel": "365scores-squad-staff",
           "sourceRole": "Coach",
-          "sourceId": 202402,
-          "recordedAt": "2026-11-23"
+          "sourceId": 98725,
+          "recordedAt": "2026-12-11"
         }
       }
     },
@@ -3409,13 +3423,13 @@
       "teamFile": "teams/rosenborg_nor.ban",
       "fields": {
         "manager": {
-          "value": "Freyr Alexandersson",
+          "value": "Alexander Tettey",
           "sourceUrl": "https://www.365scores.com/football/team/rosenborg-1986/squad",
-          "sourcePublishedAt": "2026-11-23T15:53:33.411519+00:00",
+          "sourcePublishedAt": "2026-12-11T14:09:13.616360+00:00",
           "sourceLevel": "365scores-squad-staff",
           "sourceRole": "Coach",
-          "sourceId": 114517,
-          "recordedAt": "2026-11-23"
+          "sourceId": 238377,
+          "recordedAt": "2026-12-11"
         }
       }
     },

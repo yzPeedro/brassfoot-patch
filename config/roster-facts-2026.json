@@ -2674,6 +2674,566 @@
       "teamFile": "teams/vitesse_hol.ban",
       "action": "add",
       "source": "docs/releases/v2026.6.36.md"
+    },
+    {
+      "version": "2026.6.37",
+      "date": "2026-12-11",
+      "player": "Assis",
+      "teamFile": "teams/atleticogoianiense_bra.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.37.md"
+    },
+    {
+      "version": "2026.6.37",
+      "date": "2026-12-11",
+      "player": "João Maistro",
+      "teamFile": "teams/atleticogoianiense_bra.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.37.md"
+    },
+    {
+      "version": "2026.6.37",
+      "date": "2026-12-11",
+      "player": "Lucas Ramires",
+      "teamFile": "teams/atleticogoianiense_bra.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.37.md"
+    },
+    {
+      "version": "2026.6.37",
+      "date": "2026-12-11",
+      "player": "Daniel Peixoto",
+      "teamFile": "teams/atleticogoianiense_bra.ban",
+      "action": "remove",
+      "source": "docs/releases/v2026.6.37.md"
+    },
+    {
+      "version": "2026.6.37",
+      "date": "2026-12-11",
+      "player": "Felipe Guimarães",
+      "teamFile": "teams/atleticogoianiense_bra.ban",
+      "action": "remove",
+      "source": "docs/releases/v2026.6.37.md"
+    },
+    {
+      "version": "2026.6.37",
+      "date": "2026-12-11",
+      "player": "Geovany",
+      "teamFile": "teams/atleticogoianiense_bra.ban",
+      "action": "remove",
+      "source": "docs/releases/v2026.6.37.md"
+    },
+    {
+      "version": "2026.6.37",
+      "date": "2026-12-11",
+      "player": "Kahiser Lenis",
+      "teamFile": "teams/atleticogoianiense_bra.ban",
+      "action": "remove",
+      "source": "docs/releases/v2026.6.37.md"
+    },
+    {
+      "version": "2026.6.37",
+      "date": "2026-12-11",
+      "player": "Renanzinho",
+      "teamFile": "teams/avai_bra.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.37.md"
+    },
+    {
+      "version": "2026.6.37",
+      "date": "2026-12-11",
+      "player": "William",
+      "teamFile": "teams/avai_bra.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.37.md"
+    },
+    {
+      "version": "2026.6.37",
+      "date": "2026-12-11",
+      "player": "Douglas Teixeira",
+      "teamFile": "teams/avai_bra.ban",
+      "action": "remove",
+      "source": "docs/releases/v2026.6.37.md"
+    },
+    {
+      "version": "2026.6.37",
+      "date": "2026-12-11",
+      "player": "Filipe",
+      "teamFile": "teams/avai_bra.ban",
+      "action": "remove",
+      "source": "docs/releases/v2026.6.37.md"
+    },
+    {
+      "version": "2026.6.37",
+      "date": "2026-12-11",
+      "player": "João Vitor",
+      "teamFile": "teams/avai_bra.ban",
+      "action": "remove",
+      "source": "docs/releases/v2026.6.37.md"
+    },
+    {
+      "version": "2026.6.37",
+      "date": "2026-12-11",
+      "player": "Juanzin",
+      "teamFile": "teams/avai_bra.ban",
+      "action": "remove",
+      "source": "docs/releases/v2026.6.37.md"
+    },
+    {
+      "version": "2026.6.37",
+      "date": "2026-12-11",
+      "player": "Vinícius Gugel",
+      "teamFile": "teams/avai_bra.ban",
+      "action": "remove",
+      "source": "docs/releases/v2026.6.37.md"
+    },
+    {
+      "version": "2026.6.37",
+      "date": "2026-12-11",
+      "player": "Declan Osagie",
+      "teamFile": "teams/bohemians_irl.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.37.md"
+    },
+    {
+      "version": "2026.6.37",
+      "date": "2026-12-11",
+      "player": "James McManus",
+      "teamFile": "teams/bohemians_irl.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.37.md"
+    },
+    {
+      "version": "2026.6.37",
+      "date": "2026-12-11",
+      "player": "Leigh Kavanagh",
+      "teamFile": "teams/bohemians_irl.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.37.md"
+    },
+    {
+      "version": "2026.6.37",
+      "date": "2026-12-11",
+      "player": "Nino Paraíba",
+      "teamFile": "teams/botafogopb_bra.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.37.md"
+    },
+    {
+      "version": "2026.6.37",
+      "date": "2026-12-11",
+      "player": "Kayon",
+      "teamFile": "teams/botafogopb_bra.ban",
+      "action": "remove",
+      "source": "docs/releases/v2026.6.37.md"
+    },
+    {
+      "version": "2026.6.37",
+      "date": "2026-12-11",
+      "player": "Kauan Lindes",
+      "teamFile": "teams/botafogorj_bra.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.37.md"
+    },
+    {
+      "version": "2026.6.37",
+      "date": "2026-12-11",
+      "player": "Biel Fonseca",
+      "teamFile": "teams/brusquesc_bra.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.37.md"
+    },
+    {
+      "version": "2026.6.37",
+      "date": "2026-12-11",
+      "player": "João Maistro",
+      "teamFile": "teams/brusquesc_bra.ban",
+      "action": "remove",
+      "source": "docs/releases/v2026.6.37.md"
+    },
+    {
+      "version": "2026.6.37",
+      "date": "2026-12-11",
+      "player": "Rodrigo Ferreira",
+      "teamFile": "teams/ceara_bra.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.37.md"
+    },
+    {
+      "version": "2026.6.37",
+      "date": "2026-12-11",
+      "player": "Caíque França",
+      "teamFile": "teams/ceara_bra.ban",
+      "action": "remove",
+      "source": "docs/releases/v2026.6.37.md"
+    },
+    {
+      "version": "2026.6.37",
+      "date": "2026-12-11",
+      "player": "Matheus Nogueira",
+      "teamFile": "teams/ceara_bra.ban",
+      "action": "remove",
+      "source": "docs/releases/v2026.6.37.md"
+    },
+    {
+      "version": "2026.6.37",
+      "date": "2026-12-11",
+      "player": "David Da Hora",
+      "teamFile": "teams/coritiba_bra.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.37.md"
+    },
+    {
+      "version": "2026.6.37",
+      "date": "2026-12-11",
+      "player": "Felipe Guimarães",
+      "teamFile": "teams/coritiba_bra.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.37.md"
+    },
+    {
+      "version": "2026.6.37",
+      "date": "2026-12-11",
+      "player": "Anderson Dias",
+      "teamFile": "teams/crb_bra.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.37.md"
+    },
+    {
+      "version": "2026.6.37",
+      "date": "2026-12-11",
+      "player": "Léo Maia",
+      "teamFile": "teams/crb_bra.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.37.md"
+    },
+    {
+      "version": "2026.6.37",
+      "date": "2026-12-11",
+      "player": "Mateus Pureza",
+      "teamFile": "teams/crb_bra.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.37.md"
+    },
+    {
+      "version": "2026.6.37",
+      "date": "2026-12-11",
+      "player": "Crystopher",
+      "teamFile": "teams/crb_bra.ban",
+      "action": "remove",
+      "source": "docs/releases/v2026.6.37.md"
+    },
+    {
+      "version": "2026.6.37",
+      "date": "2026-12-11",
+      "player": "Kevin",
+      "teamFile": "teams/crb_bra.ban",
+      "action": "remove",
+      "source": "docs/releases/v2026.6.37.md"
+    },
+    {
+      "version": "2026.6.37",
+      "date": "2026-12-11",
+      "player": "Ygor Catatau",
+      "teamFile": "teams/crb_bra.ban",
+      "action": "remove",
+      "source": "docs/releases/v2026.6.37.md"
+    },
+    {
+      "version": "2026.6.37",
+      "date": "2026-12-11",
+      "player": "Heitor Roca",
+      "teamFile": "teams/criciuma_bra.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.37.md"
+    },
+    {
+      "version": "2026.6.37",
+      "date": "2026-12-11",
+      "player": "Matheus Streit",
+      "teamFile": "teams/criciuma_bra.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.37.md"
+    },
+    {
+      "version": "2026.6.37",
+      "date": "2026-12-11",
+      "player": "Petterson",
+      "teamFile": "teams/criciuma_bra.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.37.md"
+    },
+    {
+      "version": "2026.6.37",
+      "date": "2026-12-11",
+      "player": "Eliel Costa",
+      "teamFile": "teams/criciuma_bra.ban",
+      "action": "remove",
+      "source": "docs/releases/v2026.6.37.md"
+    },
+    {
+      "version": "2026.6.37",
+      "date": "2026-12-11",
+      "player": "Fágner",
+      "teamFile": "teams/cruzeiro_bra.ban",
+      "action": "remove",
+      "source": "docs/releases/v2026.6.37.md"
+    },
+    {
+      "version": "2026.6.37",
+      "date": "2026-12-11",
+      "player": "Marcelo Henrique",
+      "teamFile": "teams/cuiaba_bra.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.37.md"
+    },
+    {
+      "version": "2026.6.37",
+      "date": "2026-12-11",
+      "player": "Jean Carlos",
+      "teamFile": "teams/cuiaba_bra.ban",
+      "action": "remove",
+      "source": "docs/releases/v2026.6.37.md"
+    },
+    {
+      "version": "2026.6.37",
+      "date": "2026-12-11",
+      "player": "João Araujo",
+      "teamFile": "teams/cuiaba_bra.ban",
+      "action": "remove",
+      "source": "docs/releases/v2026.6.37.md"
+    },
+    {
+      "version": "2026.6.37",
+      "date": "2026-12-11",
+      "player": "Ramon",
+      "teamFile": "teams/cuiaba_bra.ban",
+      "action": "remove",
+      "source": "docs/releases/v2026.6.37.md"
+    },
+    {
+      "version": "2026.6.37",
+      "date": "2026-12-11",
+      "player": "Edson Lucas",
+      "teamFile": "teams/ferroviaria_sp.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.37.md"
+    },
+    {
+      "version": "2026.6.37",
+      "date": "2026-12-11",
+      "player": "Moraes",
+      "teamFile": "teams/goias.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.37.md"
+    },
+    {
+      "version": "2026.6.37",
+      "date": "2026-12-11",
+      "player": "Bruno Sávio",
+      "teamFile": "teams/goias.ban",
+      "action": "remove",
+      "source": "docs/releases/v2026.6.37.md"
+    },
+    {
+      "version": "2026.6.37",
+      "date": "2026-12-11",
+      "player": "Felipe Clemente",
+      "teamFile": "teams/goias.ban",
+      "action": "remove",
+      "source": "docs/releases/v2026.6.37.md"
+    },
+    {
+      "version": "2026.6.37",
+      "date": "2026-12-11",
+      "player": "Alemao",
+      "teamFile": "teams/interlimeirasp_bra.ban",
+      "action": "remove",
+      "source": "docs/releases/v2026.6.37.md"
+    },
+    {
+      "version": "2026.6.37",
+      "date": "2026-12-11",
+      "player": "Heitor Roca",
+      "teamFile": "teams/interlimeirasp_bra.ban",
+      "action": "remove",
+      "source": "docs/releases/v2026.6.37.md"
+    },
+    {
+      "version": "2026.6.37",
+      "date": "2026-12-11",
+      "player": "Emerson Galego",
+      "teamFile": "teams/juventude.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.37.md"
+    },
+    {
+      "version": "2026.6.37",
+      "date": "2026-12-11",
+      "player": "Ari Moura",
+      "teamFile": "teams/juventude.ban",
+      "action": "remove",
+      "source": "docs/releases/v2026.6.37.md"
+    },
+    {
+      "version": "2026.6.37",
+      "date": "2026-12-11",
+      "player": "Ronald Barcellos",
+      "teamFile": "teams/maringapr.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.37.md"
+    },
+    {
+      "version": "2026.6.37",
+      "date": "2026-12-11",
+      "player": "Anis Soubeir",
+      "teamFile": "teams/monaco_fr.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.37.md"
+    },
+    {
+      "version": "2026.6.37",
+      "date": "2026-12-11",
+      "player": "Brenno Pereira",
+      "teamFile": "teams/operario_pr.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.37.md"
+    },
+    {
+      "version": "2026.6.37",
+      "date": "2026-12-11",
+      "player": "Jhan Torres",
+      "teamFile": "teams/operario_pr.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.37.md"
+    },
+    {
+      "version": "2026.6.37",
+      "date": "2026-12-11",
+      "player": "Matheus Nogueira",
+      "teamFile": "teams/paysandu.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.37.md"
+    },
+    {
+      "version": "2026.6.37",
+      "date": "2026-12-11",
+      "player": "Matheus Goiás",
+      "teamFile": "teams/saobernardo_sp.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.37.md"
+    },
+    {
+      "version": "2026.6.37",
+      "date": "2026-12-11",
+      "player": "Nycollas Lopo",
+      "teamFile": "teams/saobernardo_sp.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.37.md"
+    },
+    {
+      "version": "2026.6.37",
+      "date": "2026-12-11",
+      "player": "Caio Garcez",
+      "teamFile": "teams/saobernardo_sp.ban",
+      "action": "remove",
+      "source": "docs/releases/v2026.6.37.md"
+    },
+    {
+      "version": "2026.6.37",
+      "date": "2026-12-11",
+      "player": "Dudu Miraíma",
+      "teamFile": "teams/saobernardo_sp.ban",
+      "action": "remove",
+      "source": "docs/releases/v2026.6.37.md"
+    },
+    {
+      "version": "2026.6.37",
+      "date": "2026-12-11",
+      "player": "Rodrigo Ferreira",
+      "teamFile": "teams/saobernardo_sp.ban",
+      "action": "remove",
+      "source": "docs/releases/v2026.6.37.md"
+    },
+    {
+      "version": "2026.6.37",
+      "date": "2026-12-11",
+      "player": "Luciano",
+      "teamFile": "teams/sport.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.37.md"
+    },
+    {
+      "version": "2026.6.37",
+      "date": "2026-12-11",
+      "player": "Biel Fonseca",
+      "teamFile": "teams/sport.ban",
+      "action": "remove",
+      "source": "docs/releases/v2026.6.37.md"
+    },
+    {
+      "version": "2026.6.37",
+      "date": "2026-12-11",
+      "player": "Edson Lucas",
+      "teamFile": "teams/sport.ban",
+      "action": "remove",
+      "source": "docs/releases/v2026.6.37.md"
+    },
+    {
+      "version": "2026.6.37",
+      "date": "2026-12-11",
+      "player": "Pedro Perotti",
+      "teamFile": "teams/sport.ban",
+      "action": "remove",
+      "source": "docs/releases/v2026.6.37.md"
+    },
+    {
+      "version": "2026.6.37",
+      "date": "2026-12-11",
+      "player": "Kanan Feyziyev",
+      "teamFile": "teams/sumqayit_azb.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.37.md"
+    },
+    {
+      "version": "2026.6.37",
+      "date": "2026-12-11",
+      "player": "Marco Antônio",
+      "teamFile": "teams/vilago.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.37.md"
+    },
+    {
+      "version": "2026.6.37",
+      "date": "2026-12-11",
+      "player": "Breno Augusto",
+      "teamFile": "teams/vilago.ban",
+      "action": "remove",
+      "source": "docs/releases/v2026.6.37.md"
+    },
+    {
+      "version": "2026.6.37",
+      "date": "2026-12-11",
+      "player": "Jonathan Costa",
+      "teamFile": "teams/vilago.ban",
+      "action": "remove",
+      "source": "docs/releases/v2026.6.37.md"
+    },
+    {
+      "version": "2026.6.37",
+      "date": "2026-12-11",
+      "player": "Nathan Camargo",
+      "teamFile": "teams/vilago.ban",
+      "action": "remove",
+      "source": "docs/releases/v2026.6.37.md"
+    },
+    {
+      "version": "2026.6.37",
+      "date": "2026-12-11",
+      "player": "Rafa Silva",
+      "teamFile": "teams/vilago.ban",
+      "action": "remove",
+      "source": "docs/releases/v2026.6.37.md"
     }
   ]
 }
