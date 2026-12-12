@@ -1,7 +1,24 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T11:12:00-03:00",
+  "updatedAt": "2026-12-12T10:04:43-03:00",
   "entries": [
+    {
+      "id": "patch-2026-6-38",
+      "version": "2026.6.38",
+      "date": "2026-12-12T10:04:43-03:00",
+      "title": "Três vínculos e um técnico atualizados",
+      "kind": "patch",
+      "summary": "Registra uma transferência, retira dois jogadores e atualiza 14 idades e um técnico.",
+      "changes": [
+        "Jean Dias deixa Cuiabá e passa a integrar Avaí.",
+        "Paulo Henrique e Welliton retirados de Fluminense e Fortaleza.",
+        "14 idades atualizadas.",
+        "Flamengo: Joaquín Papa assume como técnico.",
+        "Diferenças sem confirmação ficaram retidas e os últimos dados publicados foram preservados.",
+        "Hub 1.4.6, executável, ligas, escudos, camisas e campo animado permanecem iguais."
+      ],
+      "url": "https://github.com/yzPeedro/brassfoot-patch/releases/tag/v2026.6.38"
+    },
     {
       "id": "patch-2026-6-37",
       "version": "2026.6.37",

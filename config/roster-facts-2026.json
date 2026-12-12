@@ -3234,6 +3234,38 @@
       "teamFile": "teams/vilago.ban",
       "action": "remove",
       "source": "docs/releases/v2026.6.37.md"
+    },
+    {
+      "version": "2026.6.38",
+      "date": "2026-12-12",
+      "player": "Jean Dias",
+      "teamFile": "teams/avai_bra.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.38.md"
+    },
+    {
+      "version": "2026.6.38",
+      "date": "2026-12-12",
+      "player": "Jean Dias",
+      "teamFile": "teams/cuiaba_bra.ban",
+      "action": "remove",
+      "source": "docs/releases/v2026.6.38.md"
+    },
+    {
+      "version": "2026.6.38",
+      "date": "2026-12-12",
+      "player": "Paulo Henrique",
+      "teamFile": "teams/flurj.ban",
+      "action": "remove",
+      "source": "docs/releases/v2026.6.38.md"
+    },
+    {
+      "version": "2026.6.38",
+      "date": "2026-12-12",
+      "player": "Welliton",
+      "teamFile": "teams/fortaleza.ban",
+      "action": "remove",
+      "source": "docs/releases/v2026.6.38.md"
     }
   ]
 }
