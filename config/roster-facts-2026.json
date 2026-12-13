@@ -3266,6 +3266,38 @@
       "teamFile": "teams/fortaleza.ban",
       "action": "remove",
       "source": "docs/releases/v2026.6.38.md"
+    },
+    {
+      "version": "2026.6.39",
+      "date": "2026-12-13",
+      "player": "Joaquin Lavega",
+      "teamFile": "teams/flurj.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.39.md"
+    },
+    {
+      "version": "2026.6.39",
+      "date": "2026-12-13",
+      "player": "Keno",
+      "teamFile": "teams/flurj.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.39.md"
+    },
+    {
+      "version": "2026.6.39",
+      "date": "2026-12-13",
+      "player": "Ítalo Carvalho",
+      "teamFile": "teams/paysandu.ban",
+      "action": "remove",
+      "source": "docs/releases/v2026.6.39.md"
+    },
+    {
+      "version": "2026.6.39",
+      "date": "2026-12-13",
+      "player": "Ítalo Carvalho",
+      "teamFile": "teams/remo.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.39.md"
     }
   ]
 }
