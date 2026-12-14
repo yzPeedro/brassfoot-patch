@@ -2,7 +2,7 @@
   "schemaVersion": 4,
   "kind": "BRASFOOT_RELEASE_PATCH",
   "patchSeason": 2026,
-  "version": "2026.6.39",
+  "version": "2026.6.40",
   "publicationAllowed": true,
   "compatibilityTestedInGame": false,
   "channel": "stable",
@@ -5799,9 +5799,10 @@
       "operation": "replace",
       "path": "teams/girona_esp.ban",
       "size": 2252,
-      "sha256": "4f2328adddf17d015ecc96d4100aa140bbddd25995a0794b4e48cf9ca2c0213e",
+      "sha256": "76ca14ca41d2de015f4019636b8046c3835cbbe0cf81e8254f37d71b9e30e775",
       "acceptedOriginalSha256": [
         "53e6fc89910761c17f45f074e850137fbcb137cc9196708b1f4ced1b30535066",
+        "4f2328adddf17d015ecc96d4100aa140bbddd25995a0794b4e48cf9ca2c0213e",
         "d56fade606c9c94ab05556771413832b05d31a2651f29f3959ab31832fbe5368",
         "efb6b8d90385a936a959a1ecd31f4db3d8da4b2968ee67174dfb41f81789e31b",
         "b9acc9cfebe8334b7f4e9367ed58e375820c1c37c47915f152a4aca676e714c5"
@@ -6128,9 +6129,10 @@
       "operation": "replace",
       "path": "teams/hajduk_cro.ban",
       "size": 3885,
-      "sha256": "01aae3ddb6d4ddf1e76d17ffe2042de9f49da60f87f37bc459911c65916b2959",
+      "sha256": "7f55c25c61d0e8ab2a614a6e9d3b0e9ab3a8cd4c6164f2956d7ca03de07e9fc2",
       "acceptedOriginalSha256": [
         "ba24363540beaf9d85c2ce5d1b8b4bb4da9e160660e153e32e23151cd9835fab",
+        "01aae3ddb6d4ddf1e76d17ffe2042de9f49da60f87f37bc459911c65916b2959",
         "ae92a142c0b98d6e4ec1b1a0c8fe01aa56f3f28d8e68bcf1fdc4a5883e082b2f",
         "94db1180e0afcbe59dbe0be07f6ef47a1ce20b4395fda7e511d60f36e54687d9",
         "f6d058220ba870c742f83b1914269453820bdf168acf5d78f0c66f720e7b5730",
@@ -6169,9 +6171,10 @@
       "operation": "replace",
       "path": "teams/hapoelbeersheva_isr.ban",
       "size": 3317,
-      "sha256": "ee6bf79c82e7886d366bea23dd59865057ccef33e91e8ae22c072e7886257950",
+      "sha256": "b9bbb7920caf64639f0998b68a76b2fcddb12b91852fee6e615f388b2d9328d4",
       "acceptedOriginalSha256": [
         "7ad145d611b3576128806c84d99796c599eaf0fb7a04044ccfefc3a20be94de6",
+        "ee6bf79c82e7886d366bea23dd59865057ccef33e91e8ae22c072e7886257950",
         "fa302b285e85bbe559027edd8ad02cedde56b1460feaed4bf4b81772cb911974",
         "22030333f80ee2b7fbec45f8720300dcdfa8ff87b610810f48f1e2807619b886",
         "9cbe63be716e25d574993c345f300cc46433ba70078b41b620eac6a0658ee253",
@@ -6588,9 +6591,10 @@
       "operation": "replace",
       "path": "teams/inter_it.ban",
       "size": 2150,
-      "sha256": "5f0b2d5f5e3ce50409cb919997a532b9aa72ee0b1883a8816086e1cf23abe3cb",
+      "sha256": "f930aa2e1cd54a038842aac5b173186545fdb2abdb66aac7f9a63c682b37632b",
       "acceptedOriginalSha256": [
         "0661f78b36b98519d1cce58500b6b47c080d0dc86aa3e1baca0f221a6a7129e1",
+        "5f0b2d5f5e3ce50409cb919997a532b9aa72ee0b1883a8816086e1cf23abe3cb",
         "a0b58d5bdc2fc4361bd740db34a9960dd1aeba4227ff4b2b905a80ec8c9417ca",
         "2d1cf91dcfe384ea3377e047457b92d6b552538b09f88c2a52e46a185385f42a",
         "b2cff25c8f5db64f8d53047bcdb83a9289e7f71bd484373017b7a300a1d1c532",
@@ -6953,9 +6957,10 @@
       "operation": "replace",
       "path": "teams/juventus_it.ban",
       "size": 2467,
-      "sha256": "2285bd94efc8dd00d7d84cec54802f5a13305c573e362f3b9292514bcc0d21ce",
+      "sha256": "136b4a42f38548862f0a9668642cf7395adcafdc9eaec21fbe8db0ed66989a7e",
       "acceptedOriginalSha256": [
         "bed85c7a04efc45e1f8ed1b7c22429cc8b0075108d1815f39648ea088a4f299b",
+        "2285bd94efc8dd00d7d84cec54802f5a13305c573e362f3b9292514bcc0d21ce",
         "9780f44a970fcfe47de19b7b1c97cd0337e8e899e8bfda1c44e1d999a8e9129d",
         "985ecd9e1e30b23c5a107b8e58277f7d70bfe898a5e799310d111315ceebc72a",
         "8fad6e7f98f6c78d17b8395f3fcc8ddb1c075ac1dcd236f60dcdedd0edb64f09",
@@ -7297,8 +7302,9 @@
       "operation": "replace",
       "path": "teams/leedsunited_ing.ban",
       "size": 2113,
-      "sha256": "e7d44da80262f14de791ac57cb372c96c2363eb2330cf68e6728e858a8142175",
+      "sha256": "a312a66c87eeac2f6841a629c30fd0d2dc18cf60d25070f4b0b3fe2a44cff1cc",
       "acceptedOriginalSha256": [
+        "e7d44da80262f14de791ac57cb372c96c2363eb2330cf68e6728e858a8142175",
         "86bd80a521d2249570e8b2806ffac5064f7401103580cf45a751f9741d9acdd0"
       ],
       "allowMissing": true,
@@ -8514,9 +8520,10 @@
       "operation": "replace",
       "path": "teams/neftci_aze.ban",
       "size": 2544,
-      "sha256": "284291b47b3e3293d31e1418e537faf2c801699debe50d82268a93fab0cd3ba9",
+      "sha256": "b3480ce199098591d6da6a184cf16ec308d7812ab03208e6dd9c3a8ac4f0f1f3",
       "acceptedOriginalSha256": [
         "966743c0e20a0e4d30d62ea4edc110d5a81ae60049f695735b599e0130ae423e",
+        "284291b47b3e3293d31e1418e537faf2c801699debe50d82268a93fab0cd3ba9",
         "a3e38fce461fc66762fc3731eb760a82dbb6a931b1e70d1ea0f9362d263f7e77",
         "f5d32e6546f3cd06424361e6ca9e2bda025ad9276fc821cef5d1388588b78c66",
         "7b18641de886f91979a45f7b032dcf131f9e2c730cc93f77633595e6f0335c39",
@@ -10091,9 +10098,10 @@
       "operation": "replace",
       "path": "teams/realsociedad_esp.ban",
       "size": 2201,
-      "sha256": "e30a0fadddaa47a0965a40721df1a75ed108f170c71cdac6720b604e2e16948b",
+      "sha256": "85e00391c41c0bc644a5bf806bedde44df16a18ef121e0ba6a2f4894a7de409c",
       "acceptedOriginalSha256": [
         "cd22ebbe61ea3c50b5b221e1d788c406498d4304a56f70e984028681950b9fc2",
+        "e30a0fadddaa47a0965a40721df1a75ed108f170c71cdac6720b604e2e16948b",
         "7132785c154d4a596c153da02efd1d3ca143c92e95a3049c32c16ae601c493b1",
         "2a4b53361a2f716195b8b722f8598a3e2fa2dda0ecca9e1d48b6a361e2da5ec3",
         "b896eb8c821870ba0363c032ba23a988e9749fc5c33ba7c6bfc522e0be1558de"
@@ -11113,9 +11121,10 @@
       "operation": "replace",
       "path": "teams/shakhtar_ucr.ban",
       "size": 2799,
-      "sha256": "cbccc8878651f6d71d6a7c0c863266daf4af154be12935fdc01c5a2f04658b23",
+      "sha256": "60dab699d8bd27c1442dbf7a254728704b923066a35ad15e4d96a70a964a01cd",
       "acceptedOriginalSha256": [
         "21be719fdf7ab653085b78e02196389eb4ca7403132143794842655eb9be9e3e",
+        "cbccc8878651f6d71d6a7c0c863266daf4af154be12935fdc01c5a2f04658b23",
         "0b070b29c3831618cd093dc0295bc4bcaba62025fd231e048a00fca2a737d691",
         "4793ea2e7e74eaa527b6acb251f67194a2f8ee0c8485b403534454304cb63927",
         "b2ddf8bbe7a049441c4df09eeb12219c47a0f08a893a854e44e36da79640ebaa"
@@ -12545,8 +12554,9 @@
       "operation": "replace",
       "path": "teams/venezia_ita.ban",
       "size": 2888,
-      "sha256": "d1ceb50a208fae6a4a415d05878f8de1b9e50d3c730e6a16f58e88337a908210",
+      "sha256": "e1493a445776c1336b66fe2c46d47ff3c06206043c2326a934838ff37bc4f5f2",
       "acceptedOriginalSha256": [
+        "d1ceb50a208fae6a4a415d05878f8de1b9e50d3c730e6a16f58e88337a908210",
         "00112a06a754e60979c62eef5bcf2e88d0910c866eb543ec31d62304a638b03e",
         "e6a26dcf794e25b1e4d71b7e1588b023692f50b5eacf492928c84def71149a7d",
         "98af984137c4e58e33b7f69f4ffb3352c83b9f29869f6d6ed516b6cbeddafee2"
@@ -12635,9 +12645,10 @@
       "operation": "replace",
       "path": "teams/vilago.ban",
       "size": 2325,
-      "sha256": "e9685962df20aadca04a76379485f8846ee86b0585d007c7a8c4b2148290f1c6",
+      "sha256": "9bb8ca0d5ba0f143c78f320f1722b24b97f0e60f8b0e0454b1764a8b6b24d955",
       "acceptedOriginalSha256": [
         "5282afc4b2400a3a865ba13648ab46cab0991a6021b59e368cb229fe1e9be0e0",
+        "e9685962df20aadca04a76379485f8846ee86b0585d007c7a8c4b2148290f1c6",
         "3d8f1e3ebe75e2180244d084ec30c25956d09e933ee541f49e77bba768a3b3d8",
         "33d481215200e5dfb4e96bd17a313c3936ada1f254c337901d49f9a016c49004",
         "a6faf0f9cabcd5f02c68b73ddc15a7c4dd8b3ae594ba495e8d1fecf569325a83",

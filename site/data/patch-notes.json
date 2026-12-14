@@ -1,7 +1,21 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13T10:56:54-03:00",
+  "updatedAt": "2026-12-14T10:55:01-03:00",
   "entries": [
+    {
+      "id": "patch-2026-6-40",
+      "version": "2026.6.40",
+      "date": "2026-12-14T10:55:01-03:00",
+      "title": "11 idades atualizadas",
+      "kind": "patch",
+      "summary": "Atualiza 11 idades.",
+      "changes": [
+        "11 idades atualizadas.",
+        "Diferenças sem confirmação ficaram retidas e os últimos dados publicados foram preservados.",
+        "Hub 1.4.6, executável, ligas, escudos, camisas e campo animado permanecem iguais."
+      ],
+      "url": "https://github.com/yzPeedro/brassfoot-patch/releases/tag/v2026.6.40"
+    },
     {
       "id": "patch-2026-6-39",
       "version": "2026.6.39",
