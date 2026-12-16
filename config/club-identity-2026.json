@@ -1799,13 +1799,13 @@
       "teamFile": "teams/goias.ban",
       "fields": {
         "manager": {
-          "value": "Mozart Santos",
+          "value": "Roger Silva",
           "sourceUrl": "https://www.365scores.com/football/team/goias-1217/squad",
-          "sourcePublishedAt": "2026-11-23T15:53:32.903012+00:00",
+          "sourcePublishedAt": "2026-12-16T14:59:08.756190+00:00",
           "sourceLevel": "365scores-squad-staff",
           "sourceRole": "Coach",
-          "sourceId": 81296,
-          "recordedAt": "2026-11-23"
+          "sourceId": 155339,
+          "recordedAt": "2026-12-16"
         }
       }
     },
@@ -2037,13 +2037,13 @@
       "teamFile": "teams/internacional_bra.ban",
       "fields": {
         "manager": {
-          "value": "Eduardo Baptista",
+          "value": "Jair Ventura",
           "sourceUrl": "https://www.365scores.com/football/team/internacional-1219/squad",
-          "sourcePublishedAt": "2026-11-23T15:53:32.903012+00:00",
+          "sourcePublishedAt": "2026-12-16T14:59:08.756190+00:00",
           "sourceLevel": "365scores-squad-staff",
           "sourceRole": "Coach",
-          "sourceId": 181709,
-          "recordedAt": "2026-11-23"
+          "sourceId": 45197,
+          "recordedAt": "2026-12-16"
         }
       }
     },
@@ -2569,13 +2569,13 @@
       "teamFile": "teams/malaga_esp.ban",
       "fields": {
         "manager": {
-          "value": "Juan Funes",
+          "value": "Francis Bravo",
           "sourceUrl": "https://www.365scores.com/football/team/malaga-152/squad",
-          "sourcePublishedAt": "2026-11-23T15:53:31.705109+00:00",
+          "sourcePublishedAt": "2026-12-16T14:59:07.344283+00:00",
           "sourceLevel": "365scores-squad-staff",
           "sourceRole": "Coach",
-          "sourceId": 227659,
-          "recordedAt": "2026-11-23"
+          "sourceId": 275556,
+          "recordedAt": "2026-12-16"
         }
       }
     },
@@ -3353,13 +3353,13 @@
       "teamFile": "teams/rennes_fr.ban",
       "fields": {
         "manager": {
-          "value": "Sébastien Tambouret",
+          "value": "Walid Regragui",
           "sourceUrl": "https://www.365scores.com/football/team/rennes-477/squad",
-          "sourcePublishedAt": "2026-12-09T14:24:45.622879+00:00",
+          "sourcePublishedAt": "2026-12-16T14:59:07.878882+00:00",
           "sourceLevel": "365scores-squad-staff",
           "sourceRole": "Coach",
-          "sourceId": 189312,
-          "recordedAt": "2026-12-09"
+          "sourceId": 73965,
+          "recordedAt": "2026-12-16"
         }
       }
     },
