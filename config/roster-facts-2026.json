@@ -3698,6 +3698,126 @@
       "teamFile": "teams/villareal_esp.ban",
       "action": "add",
       "source": "docs/releases/v2026.6.41.md"
+    },
+    {
+      "version": "2026.6.42",
+      "date": "2026-12-17",
+      "player": "Bilal Demirağ",
+      "teamFile": "teams/alanyaspor_tur.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.42.md"
+    },
+    {
+      "version": "2026.6.42",
+      "date": "2026-12-17",
+      "player": "Veysel Unal",
+      "teamFile": "teams/alanyaspor_tur.ban",
+      "action": "remove",
+      "source": "docs/releases/v2026.6.42.md"
+    },
+    {
+      "version": "2026.6.42",
+      "date": "2026-12-17",
+      "player": "Yusuf Can",
+      "teamFile": "teams/alanyaspor_tur.ban",
+      "action": "remove",
+      "source": "docs/releases/v2026.6.42.md"
+    },
+    {
+      "version": "2026.6.42",
+      "date": "2026-12-17",
+      "player": "Yusuf Karagöz",
+      "teamFile": "teams/alanyaspor_tur.ban",
+      "action": "remove",
+      "source": "docs/releases/v2026.6.42.md"
+    },
+    {
+      "version": "2026.6.42",
+      "date": "2026-12-17",
+      "player": "Nathan",
+      "teamFile": "teams/avai_bra.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.42.md"
+    },
+    {
+      "version": "2026.6.42",
+      "date": "2026-12-17",
+      "player": "Jean Lucas",
+      "teamFile": "teams/avai_bra.ban",
+      "action": "remove",
+      "source": "docs/releases/v2026.6.42.md"
+    },
+    {
+      "version": "2026.6.42",
+      "date": "2026-12-17",
+      "player": "Carlinhos",
+      "teamFile": "teams/ceara_bra.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.42.md"
+    },
+    {
+      "version": "2026.6.42",
+      "date": "2026-12-17",
+      "player": "Luka Ilic",
+      "teamFile": "teams/estrelavermelha_ser.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.42.md"
+    },
+    {
+      "version": "2026.6.42",
+      "date": "2026-12-17",
+      "player": "Bastos",
+      "teamFile": "teams/fortaleza.ban",
+      "action": "remove",
+      "source": "docs/releases/v2026.6.42.md"
+    },
+    {
+      "version": "2026.6.42",
+      "date": "2026-12-17",
+      "player": "Jean Lucas",
+      "teamFile": "teams/goias.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.42.md"
+    },
+    {
+      "version": "2026.6.42",
+      "date": "2026-12-17",
+      "player": "Guillem Molina",
+      "teamFile": "teams/huesca_esp.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.42.md"
+    },
+    {
+      "version": "2026.6.42",
+      "date": "2026-12-17",
+      "player": "Gabriel Veron",
+      "teamFile": "teams/porto.ban",
+      "action": "remove",
+      "source": "docs/releases/v2026.6.42.md"
+    },
+    {
+      "version": "2026.6.42",
+      "date": "2026-12-17",
+      "player": "João Afonso",
+      "teamFile": "teams/porto.ban",
+      "action": "remove",
+      "source": "docs/releases/v2026.6.42.md"
+    },
+    {
+      "version": "2026.6.42",
+      "date": "2026-12-17",
+      "player": "César Martins",
+      "teamFile": "teams/vilago.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.42.md"
+    },
+    {
+      "version": "2026.6.42",
+      "date": "2026-12-17",
+      "player": "Marko Bozicic",
+      "teamFile": "teams/vojvodina_srb.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.42.md"
     }
   ]
 }
