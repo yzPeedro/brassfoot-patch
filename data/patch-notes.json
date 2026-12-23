@@ -1,7 +1,27 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T11:20:00-03:00",
+  "updatedAt": "2026-12-23T18:11:23-03:00",
   "entries": [
+    {
+      "id": "patch-2026-6-43",
+      "version": "2026.6.43",
+      "date": "2026-12-23T18:11:23-03:00",
+      "title": "53 vínculos e cinco técnicos atualizados",
+      "kind": "patch",
+      "summary": "Registra quatro transferências, adiciona 20 jogadores, retira 29 e atualiza 98 idades, 18 nacionalidades esportivas, seis lados de campo e cinco técnicos.",
+      "changes": [
+        "Quatro transferências registradas.",
+        "20 jogadores adicionados em 13 clubes.",
+        "29 jogadores retirados em 14 clubes.",
+        "98 idades atualizadas.",
+        "18 nacionalidades esportivas atualizadas.",
+        "Seis lados de campo atualizados.",
+        "Cinco técnicos atualizados.",
+        "Diferenças sem confirmação ficaram retidas e os últimos dados publicados foram preservados.",
+        "Hub 1.4.6, executável, ligas, escudos, camisas e campo animado permanecem iguais."
+      ],
+      "url": "https://github.com/yzPeedro/brassfoot-patch/releases/tag/v2026.6.43"
+    },
     {
       "id": "patch-2026-6-42",
       "version": "2026.6.42",
