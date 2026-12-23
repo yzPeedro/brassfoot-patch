@@ -1463,13 +1463,13 @@
       "teamFile": "teams/elche_esp.ban",
       "fields": {
         "manager": {
-          "value": "Pepe Contreras",
+          "value": "Eduardo Coudet",
           "sourceUrl": "https://www.365scores.com/football/team/elche-156/squad",
-          "sourcePublishedAt": "2026-12-08T14:15:25.612649+00:00",
+          "sourcePublishedAt": "2026-12-23T21:08:45.926627+00:00",
           "sourceLevel": "365scores-squad-staff",
           "sourceRole": "Coach",
-          "sourceId": 274340,
-          "recordedAt": "2026-12-08"
+          "sourceId": 46554,
+          "recordedAt": "2026-12-23"
         }
       }
     },
@@ -1995,13 +1995,13 @@
       "teamFile": "teams/inter_and.ban",
       "fields": {
         "manager": {
-          "value": "Xavier Molist",
+          "value": "Joel Martinez",
           "sourceUrl": "https://www.365scores.com/football/team/inter-escaldes-6913/squad",
-          "sourcePublishedAt": "2026-12-10T14:52:05.548458+00:00",
+          "sourcePublishedAt": "2026-12-23T21:08:49.106469+00:00",
           "sourceLevel": "365scores-squad-staff",
           "sourceRole": "Coach",
-          "sourceId": 274906,
-          "recordedAt": "2026-12-10"
+          "sourceId": 275726,
+          "recordedAt": "2026-12-23"
         }
       }
     },
@@ -2429,13 +2429,13 @@
       "teamFile": "teams/lokomotiv_rus.ban",
       "fields": {
         "manager": {
-          "value": "Sergey Ovchinnikov",
+          "value": "Kurban Berdyev",
           "sourceUrl": "https://www.365scores.com/football/team/lokomotiv-moscow-1081/squad",
-          "sourcePublishedAt": "2026-12-09T14:24:45.992303+00:00",
+          "sourcePublishedAt": "2026-12-23T21:08:47.437668+00:00",
           "sourceLevel": "365scores-squad-staff",
           "sourceRole": "Coach",
-          "sourceId": 271813,
-          "recordedAt": "2026-12-09"
+          "sourceId": 46652,
+          "recordedAt": "2026-12-23"
         }
       }
     },
@@ -2569,13 +2569,13 @@
       "teamFile": "teams/malaga_esp.ban",
       "fields": {
         "manager": {
-          "value": "Francis Bravo",
+          "value": "Paco Lopez",
           "sourceUrl": "https://www.365scores.com/football/team/malaga-152/squad",
-          "sourcePublishedAt": "2026-12-16T14:59:07.344283+00:00",
+          "sourcePublishedAt": "2026-12-23T21:08:45.926627+00:00",
           "sourceLevel": "365scores-squad-staff",
           "sourceRole": "Coach",
-          "sourceId": 275556,
-          "recordedAt": "2026-12-16"
+          "sourceId": 57173,
+          "recordedAt": "2026-12-23"
         }
       }
     },
@@ -3703,13 +3703,13 @@
       "teamFile": "teams/sport.ban",
       "fields": {
         "manager": {
-          "value": "Mariano Soso",
+          "value": "Fábio Matias",
           "sourceUrl": "https://www.365scores.com/football/team/sport-recife-1226/squad",
-          "sourcePublishedAt": "2026-11-23T15:53:32.903012+00:00",
+          "sourcePublishedAt": "2026-12-23T21:08:47.503465+00:00",
           "sourceLevel": "365scores-squad-staff",
           "sourceRole": "Coach",
-          "sourceId": 46575,
-          "recordedAt": "2026-11-23"
+          "sourceId": 153664,
+          "recordedAt": "2026-12-23"
         }
       }
     },

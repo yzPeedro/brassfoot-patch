@@ -3818,6 +3818,462 @@
       "teamFile": "teams/vojvodina_srb.ban",
       "action": "add",
       "source": "docs/releases/v2026.6.42.md"
+    },
+    {
+      "version": "2026.6.43",
+      "date": "2026-12-23",
+      "player": "Yahav Gurfinkel",
+      "teamFile": "teams/BeitarJer_isr.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.43.md"
+    },
+    {
+      "version": "2026.6.43",
+      "date": "2026-12-23",
+      "player": "Aron Dadi",
+      "teamFile": "teams/Hafnarfjordur_isl.ban",
+      "action": "remove",
+      "source": "docs/releases/v2026.6.43.md"
+    },
+    {
+      "version": "2026.6.43",
+      "date": "2026-12-23",
+      "player": "Bastian Andersen",
+      "teamFile": "teams/Hafnarfjordur_isl.ban",
+      "action": "remove",
+      "source": "docs/releases/v2026.6.43.md"
+    },
+    {
+      "version": "2026.6.43",
+      "date": "2026-12-23",
+      "player": "Viktor Vidarsson",
+      "teamFile": "teams/Hafnarfjordur_isl.ban",
+      "action": "remove",
+      "source": "docs/releases/v2026.6.43.md"
+    },
+    {
+      "version": "2026.6.43",
+      "date": "2026-12-23",
+      "player": "Richmond Gyamfi",
+      "teamFile": "teams/aarhus_den.ban",
+      "action": "remove",
+      "source": "docs/releases/v2026.6.43.md"
+    },
+    {
+      "version": "2026.6.43",
+      "date": "2026-12-23",
+      "player": "Amane Romeo",
+      "teamFile": "teams/anderlecht_bel.ban",
+      "action": "remove",
+      "source": "docs/releases/v2026.6.43.md"
+    },
+    {
+      "version": "2026.6.43",
+      "date": "2026-12-23",
+      "player": "Alessio Curci",
+      "teamFile": "teams/borac_bih.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.43.md"
+    },
+    {
+      "version": "2026.6.43",
+      "date": "2026-12-23",
+      "player": "Birkir Þorsteinsson",
+      "teamFile": "teams/breidablik_isl.ban",
+      "action": "remove",
+      "source": "docs/releases/v2026.6.43.md"
+    },
+    {
+      "version": "2026.6.43",
+      "date": "2026-12-23",
+      "player": "Breki Freyr",
+      "teamFile": "teams/breidablik_isl.ban",
+      "action": "remove",
+      "source": "docs/releases/v2026.6.43.md"
+    },
+    {
+      "version": "2026.6.43",
+      "date": "2026-12-23",
+      "player": "Dagur Fjeldsted",
+      "teamFile": "teams/breidablik_isl.ban",
+      "action": "remove",
+      "source": "docs/releases/v2026.6.43.md"
+    },
+    {
+      "version": "2026.6.43",
+      "date": "2026-12-23",
+      "player": "Renzo López",
+      "teamFile": "teams/ceara_bra.ban",
+      "action": "remove",
+      "source": "docs/releases/v2026.6.43.md"
+    },
+    {
+      "version": "2026.6.43",
+      "date": "2026-12-23",
+      "player": "Breno",
+      "teamFile": "teams/crb_bra.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.43.md"
+    },
+    {
+      "version": "2026.6.43",
+      "date": "2026-12-23",
+      "player": "Carlos Hernandez",
+      "teamFile": "teams/crb_bra.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.43.md"
+    },
+    {
+      "version": "2026.6.43",
+      "date": "2026-12-23",
+      "player": "Riquelme",
+      "teamFile": "teams/crb_bra.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.43.md"
+    },
+    {
+      "version": "2026.6.43",
+      "date": "2026-12-23",
+      "player": "Fabio Alemão",
+      "teamFile": "teams/crb_bra.ban",
+      "action": "remove",
+      "source": "docs/releases/v2026.6.43.md"
+    },
+    {
+      "version": "2026.6.43",
+      "date": "2026-12-23",
+      "player": "Thiaguinho",
+      "teamFile": "teams/crb_bra.ban",
+      "action": "remove",
+      "source": "docs/releases/v2026.6.43.md"
+    },
+    {
+      "version": "2026.6.43",
+      "date": "2026-12-23",
+      "player": "Douglas Teixeira",
+      "teamFile": "teams/criciuma_bra.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.43.md"
+    },
+    {
+      "version": "2026.6.43",
+      "date": "2026-12-23",
+      "player": "Bruno Rodrigues",
+      "teamFile": "teams/cruzeiro_bra.ban",
+      "action": "remove",
+      "source": "docs/releases/v2026.6.43.md"
+    },
+    {
+      "version": "2026.6.43",
+      "date": "2026-12-23",
+      "player": "Fabio Alemão",
+      "teamFile": "teams/goias.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.43.md"
+    },
+    {
+      "version": "2026.6.43",
+      "date": "2026-12-23",
+      "player": "Bruno Rodrigues",
+      "teamFile": "teams/gremio.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.43.md"
+    },
+    {
+      "version": "2026.6.43",
+      "date": "2026-12-23",
+      "player": "Cristian Pavón",
+      "teamFile": "teams/gremio.ban",
+      "action": "remove",
+      "source": "docs/releases/v2026.6.43.md"
+    },
+    {
+      "version": "2026.6.43",
+      "date": "2026-12-23",
+      "player": "Murray Johnson",
+      "teamFile": "teams/hibernian_esc.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.43.md"
+    },
+    {
+      "version": "2026.6.43",
+      "date": "2026-12-23",
+      "player": "Zach Bruce",
+      "teamFile": "teams/hibernian_esc.ban",
+      "action": "remove",
+      "source": "docs/releases/v2026.6.43.md"
+    },
+    {
+      "version": "2026.6.43",
+      "date": "2026-12-23",
+      "player": "Thiaguinho",
+      "teamFile": "teams/juventude.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.43.md"
+    },
+    {
+      "version": "2026.6.43",
+      "date": "2026-12-23",
+      "player": "Akezhan Kalikulov",
+      "teamFile": "teams/kairat_caz.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.43.md"
+    },
+    {
+      "version": "2026.6.43",
+      "date": "2026-12-23",
+      "player": "Alexander Rafn",
+      "teamFile": "teams/krreykjavic_isl.ban",
+      "action": "remove",
+      "source": "docs/releases/v2026.6.43.md"
+    },
+    {
+      "version": "2026.6.43",
+      "date": "2026-12-23",
+      "player": "Birgir Styrmisson",
+      "teamFile": "teams/krreykjavic_isl.ban",
+      "action": "remove",
+      "source": "docs/releases/v2026.6.43.md"
+    },
+    {
+      "version": "2026.6.43",
+      "date": "2026-12-23",
+      "player": "Haukur Logi",
+      "teamFile": "teams/krreykjavic_isl.ban",
+      "action": "remove",
+      "source": "docs/releases/v2026.6.43.md"
+    },
+    {
+      "version": "2026.6.43",
+      "date": "2026-12-23",
+      "player": "Alexis Mac Allister",
+      "teamFile": "teams/liverpool_ing.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.43.md"
+    },
+    {
+      "version": "2026.6.43",
+      "date": "2026-12-23",
+      "player": "Alisson",
+      "teamFile": "teams/liverpool_ing.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.43.md"
+    },
+    {
+      "version": "2026.6.43",
+      "date": "2026-12-23",
+      "player": "Harvey Davies",
+      "teamFile": "teams/liverpool_ing.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.43.md"
+    },
+    {
+      "version": "2026.6.43",
+      "date": "2026-12-23",
+      "player": "Konstantinos Tsimikas",
+      "teamFile": "teams/liverpool_ing.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.43.md"
+    },
+    {
+      "version": "2026.6.43",
+      "date": "2026-12-23",
+      "player": "Virgil van Dijk",
+      "teamFile": "teams/liverpool_ing.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.43.md"
+    },
+    {
+      "version": "2026.6.43",
+      "date": "2026-12-23",
+      "player": "Alexis Mac",
+      "teamFile": "teams/liverpool_ing.ban",
+      "action": "remove",
+      "source": "docs/releases/v2026.6.43.md"
+    },
+    {
+      "version": "2026.6.43",
+      "date": "2026-12-23",
+      "player": "Alisson Becker",
+      "teamFile": "teams/liverpool_ing.ban",
+      "action": "remove",
+      "source": "docs/releases/v2026.6.43.md"
+    },
+    {
+      "version": "2026.6.43",
+      "date": "2026-12-23",
+      "player": "Kostas Tsimikas",
+      "teamFile": "teams/liverpool_ing.ban",
+      "action": "remove",
+      "source": "docs/releases/v2026.6.43.md"
+    },
+    {
+      "version": "2026.6.43",
+      "date": "2026-12-23",
+      "player": "Virgil van",
+      "teamFile": "teams/liverpool_ing.ban",
+      "action": "remove",
+      "source": "docs/releases/v2026.6.43.md"
+    },
+    {
+      "version": "2026.6.43",
+      "date": "2026-12-23",
+      "player": "André Luis",
+      "teamFile": "teams/miirassol_sp.ban",
+      "action": "remove",
+      "source": "docs/releases/v2026.6.43.md"
+    },
+    {
+      "version": "2026.6.43",
+      "date": "2026-12-23",
+      "player": "Eduardo",
+      "teamFile": "teams/miirassol_sp.ban",
+      "action": "remove",
+      "source": "docs/releases/v2026.6.43.md"
+    },
+    {
+      "version": "2026.6.43",
+      "date": "2026-12-23",
+      "player": "Neto Moura",
+      "teamFile": "teams/miirassol_sp.ban",
+      "action": "remove",
+      "source": "docs/releases/v2026.6.43.md"
+    },
+    {
+      "version": "2026.6.43",
+      "date": "2026-12-23",
+      "player": "Tobi Oluwayemi",
+      "teamFile": "teams/motherwell_esc.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.43.md"
+    },
+    {
+      "version": "2026.6.43",
+      "date": "2026-12-23",
+      "player": "Aslan Shirinov",
+      "teamFile": "teams/neftci_aze.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.43.md"
+    },
+    {
+      "version": "2026.6.43",
+      "date": "2026-12-23",
+      "player": "Alessio Curci",
+      "teamFile": "teams/neftci_aze.ban",
+      "action": "remove",
+      "source": "docs/releases/v2026.6.43.md"
+    },
+    {
+      "version": "2026.6.43",
+      "date": "2026-12-23",
+      "player": "Edvin Kuč",
+      "teamFile": "teams/neftci_aze.ban",
+      "action": "remove",
+      "source": "docs/releases/v2026.6.43.md"
+    },
+    {
+      "version": "2026.6.43",
+      "date": "2026-12-23",
+      "player": "Jordan Rezabala",
+      "teamFile": "teams/neftci_aze.ban",
+      "action": "remove",
+      "source": "docs/releases/v2026.6.43.md"
+    },
+    {
+      "version": "2026.6.43",
+      "date": "2026-12-23",
+      "player": "Mahdi Hasanov",
+      "teamFile": "teams/neftci_aze.ban",
+      "action": "remove",
+      "source": "docs/releases/v2026.6.43.md"
+    },
+    {
+      "version": "2026.6.43",
+      "date": "2026-12-23",
+      "player": "Nurəziz Əzizov",
+      "teamFile": "teams/neftci_aze.ban",
+      "action": "remove",
+      "source": "docs/releases/v2026.6.43.md"
+    },
+    {
+      "version": "2026.6.43",
+      "date": "2026-12-23",
+      "player": "Eduardo",
+      "teamFile": "teams/paysandu.ban",
+      "action": "remove",
+      "source": "docs/releases/v2026.6.43.md"
+    },
+    {
+      "version": "2026.6.43",
+      "date": "2026-12-23",
+      "player": "Lucas Rodrigues",
+      "teamFile": "teams/paysandu.ban",
+      "action": "remove",
+      "source": "docs/releases/v2026.6.43.md"
+    },
+    {
+      "version": "2026.6.43",
+      "date": "2026-12-23",
+      "player": "Leon Scarlett",
+      "teamFile": "teams/queensparkrangers_ing.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.43.md"
+    },
+    {
+      "version": "2026.6.43",
+      "date": "2026-12-23",
+      "player": "Rydnn McGuire",
+      "teamFile": "teams/rangers_esc.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.43.md"
+    },
+    {
+      "version": "2026.6.43",
+      "date": "2026-12-23",
+      "player": "Oleksandr Zinchenko",
+      "teamFile": "teams/royalantwerp_bel.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.43.md"
+    },
+    {
+      "version": "2026.6.43",
+      "date": "2026-12-23",
+      "player": "Lucas Rian",
+      "teamFile": "teams/saobernardo_sp.ban",
+      "action": "remove",
+      "source": "docs/releases/v2026.6.43.md"
+    },
+    {
+      "version": "2026.6.43",
+      "date": "2026-12-23",
+      "player": "Barnaby Williams",
+      "teamFile": "teams/southampton_ing.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.43.md"
+    },
+    {
+      "version": "2026.6.43",
+      "date": "2026-12-23",
+      "player": "Princewill Ehibhatiomhan",
+      "teamFile": "teams/southampton_ing.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.43.md"
+    },
+    {
+      "version": "2026.6.43",
+      "date": "2026-12-23",
+      "player": "Nuno Santos",
+      "teamFile": "teams/sporting_por.ban",
+      "action": "remove",
+      "source": "docs/releases/v2026.6.43.md"
+    },
+    {
+      "version": "2026.6.43",
+      "date": "2026-12-23",
+      "player": "Freddie Anderson",
+      "teamFile": "teams/stokecity_ing.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.43.md"
     }
   ]
 }
