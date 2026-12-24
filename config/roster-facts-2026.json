@@ -4274,6 +4274,30 @@
       "teamFile": "teams/stokecity_ing.ban",
       "action": "add",
       "source": "docs/releases/v2026.6.43.md"
+    },
+    {
+      "version": "2026.6.44",
+      "date": "2026-12-24",
+      "player": "Lukas Ceh",
+      "teamFile": "teams/celje_elv.ban",
+      "action": "remove",
+      "source": "docs/releases/v2026.6.44.md"
+    },
+    {
+      "version": "2026.6.44",
+      "date": "2026-12-24",
+      "player": "Igor Carius",
+      "teamFile": "teams/goias.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.44.md"
+    },
+    {
+      "version": "2026.6.44",
+      "date": "2026-12-24",
+      "player": "Pablo Baianinho",
+      "teamFile": "teams/paysandu.ban",
+      "action": "remove",
+      "source": "docs/releases/v2026.6.44.md"
     }
   ]
 }
