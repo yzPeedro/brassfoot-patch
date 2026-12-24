@@ -217,6 +217,8 @@ func stageComponents(root, gamePath string, selection Selection) (Plan, error) {
 	if err != nil {
 		return Plan{}, err
 	}
+	harvestOriginals(m, state.Game)
+	cm = adoptEdited(cm, state.Game)
 	staged, err := os.MkdirTemp(root, "selection-")
 	if err != nil {
 		return Plan{}, err

@@ -350,10 +350,64 @@ func componentReport(m Manifest, game string) ComponentReport {
 	return report
 }
 
+func editedFile(f ManifestFile, hash string) bool {
+	return !isCrestFile(f) && hash != f.SHA256 && hash != f.VanillaSHA256 && !contains(f.AcceptedOriginalSHA256, hash)
+}
+
+func rebuildEdited(f ManifestFile, hash string) (ManifestFile, bool) {
+	if f.VanillaMissing {
+		f.EmptyBase = true
+	} else {
+		base, ok := storedOriginal(f.VanillaSHA256)
+		if !ok {
+			return f, false
+		}
+		f.LocalBase = base
+	}
+	f.Operation = "replace"
+	f.AcceptedOriginalSHA256 = []string{hash}
+	return f, true
+}
+
+func adoptEdited(m Manifest, game string) Manifest {
+	out := m
+	out.Files = append([]ManifestFile{}, m.Files...)
+	for i, f := range out.Files {
+		if f.Path == gameExecutablePath {
+			continue
+		}
+		hash, err := sha(filepath.Join(game, filepath.FromSlash(f.Path)))
+		if err != nil || !editedFile(f, hash) || (!f.VanillaMissing && !validHash.MatchString(f.VanillaSHA256)) {
+			continue
+		}
+		if rebuilt, ok := rebuildEdited(f, hash); ok {
+			out.Files[i] = rebuilt
+		}
+	}
+	return out
+}
+
+func installedComponents(m Manifest, game string) map[string]bool {
+	installed := map[string]bool{}
+	exeHash, _ := sha(filepath.Join(game, gameExecutablePath))
+	variants := m.Components.Variants
+	installed[componentSeason] = contains(m.Components.SeasonExecutableSHA256, exeHash) || exeHash == variants[variantFull].SHA256 || exeHash == variants[variantSeason].SHA256
+	for _, f := range m.Files {
+		component := fileComponent(f)
+		if f.Path == gameExecutablePath || isCrestFile(f) || installed[component] {
+			continue
+		}
+		hash, err := sha(filepath.Join(game, filepath.FromSlash(f.Path)))
+		installed[component] = err == nil && hash != f.VanillaSHA256 && !editedFile(f, hash)
+	}
+	return installed
+}
+
 func targetManifest(m Manifest, game string, target TargetState) (Manifest, []string, error) {
 	out := m
 	out.Files = nil
 	deletes := []string{}
+	installed := installedComponents(m, game)
 	for _, f := range m.Files {
 		if f.Path == gameExecutablePath {
 			continue
@@ -376,6 +430,13 @@ func targetManifest(m Manifest, game string, target TargetState) (Manifest, []st
 			if err == nil && hash == f.SHA256 {
 				continue
 			}
+			if err == nil && editedFile(f, hash) {
+				rebuilt, ok := rebuildEdited(f, hash)
+				if !ok {
+					return Manifest{}, nil, &UnknownOriginalError{Relative: f.Path, Actual: hash, Accepted: f.AcceptedOriginalSHA256}
+				}
+				f = rebuilt
+			}
 			out.Files = append(out.Files, f)
 			continue
 		}
@@ -388,12 +449,12 @@ func targetManifest(m Manifest, game string, target TargetState) (Manifest, []st
 		if hash == f.VanillaSHA256 {
 			continue
 		}
+		if editedFile(f, hash) && !installed[fileComponent(f)] {
+			continue
+		}
 		if f.VanillaMissing {
-			if hash == f.SHA256 || contains(f.AcceptedOriginalSHA256, hash) {
-				deletes = append(deletes, f.Path)
-				continue
-			}
-			return Manifest{}, nil, &UnknownOriginalError{Relative: f.Path, Actual: hash, Accepted: f.AcceptedOriginalSHA256}
+			deletes = append(deletes, f.Path)
+			continue
 		}
 		source, ok := storedOriginal(f.VanillaSHA256)
 		if !ok && crest {

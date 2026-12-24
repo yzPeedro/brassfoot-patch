@@ -191,7 +191,8 @@ func preparePayloadWithFS(fsys fs.FS, gamePath, staged string) error {
 	if err != nil {
 		return err
 	}
-	filtered := withoutForeignCrests(manifest, game)
+	harvestOriginals(manifest, game)
+	filtered := adoptEdited(withoutForeignCrests(manifest, game), game)
 	if body, err = json.MarshalIndent(filtered, "", "  "); err != nil {
 		return err
 	}
@@ -303,7 +304,7 @@ func preparePayloadManifest(fsys fs.FS, manifest Manifest, gamePath, staged stri
 					return err
 				}
 				if digestBytes(original) != f.SHA256 || int64(len(original)) != f.Size {
-					return fmt.Errorf("nova equipe não pode sobrescrever arquivo existente: %s", f.Path)
+					return &UnknownOriginalError{Relative: f.Path, Actual: digestBytes(original), Accepted: []string{f.SHA256}}
 				}
 			} else if !os.IsNotExist(e) {
 				return fmt.Errorf("arquivo de destino incompatível: %s: %w", f.Path, e)
@@ -339,8 +340,16 @@ func preparePayloadManifest(fsys fs.FS, manifest Manifest, gamePath, staged stri
 			} else if len(f.AcceptedOriginalSHA256) != 0 {
 				return fmt.Errorf("adição com hashes de originais indevidos: %s", f.Path)
 			}
+			base := original
+			if f.EmptyBase {
+				base = nil
+			} else if f.LocalBase != "" {
+				if base, err = os.ReadFile(f.LocalBase); err != nil {
+					return fmt.Errorf("cópia original de %s indisponível: %w", f.Path, err)
+				}
+			}
 			var e error
-			output, e = buildFromRecipe(fsys, original, f)
+			output, e = buildFromRecipe(fsys, base, f)
 			if e != nil {
 				return e
 			}

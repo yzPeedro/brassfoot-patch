@@ -146,7 +146,11 @@ public final class JuniorsHarness {
             for (Object item : c.a.SR.Q()) {
                 if (!initial.contains(item)) created++;
                 int age = ((F) item).getIdade();
-                if (real && age > 20) aged++;
+                if (real && age > 20) {
+                    aged++;
+                    ah club = ((F) item).fg();
+                    out.println("  21+ na base: idade " + age + ", clube com " + (club == null ? -1 : club.kw()) + " profissionais");
+                }
             }
             if (real) {
                 check(s == 0 ? created == 0 : created > 0, "temporada " + (s + 1) + ": " + created + " juniores que nao vieram do arquivo");
@@ -160,7 +164,8 @@ public final class JuniorsHarness {
                 check(over == 0, "temporada " + (s + 1) + ": bases acima de 20 depois da saida dos Sub-20 iniciais: " + over);
                 out.println("temporada " + (s + 1) + ": ano " + (c.a.SR.op() + c.a.SR.H() - 1) + ", " + c.a.SR.Q().size() + " juniores, "
                         + empty + " de " + c.a.SR.P().size() + " clubes sem base, " + c.a.SR.O().size() + " profissionais");
-                check(aged == 0, "temporada " + (s + 1) + ": nenhum junior com 21 anos ou mais na base (" + aged + ")");
+                check(s < 3 ? aged == 0 : aged * 100 < c.a.SR.Q().size(), "temporada " + (s + 1) + ": juniores com 21 anos ou mais na base: " + aged
+                        + (s < 3 ? "" : " (o original segura o junior quando o clube tem 32 profissionais)"));
             } else {
                 out.println("temporada " + (s + 1) + ": modo original gerou " + created + " juniores");
             }

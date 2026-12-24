@@ -51,7 +51,7 @@ func TestV3AddRollbackAndCollisionSafety(t *testing.T){
   if _,err=os.Lstat(filepath.Join(game,"teams","created.ban"));!os.IsNotExist(err){t.Fatal("rolled back added file still exists")}
   unchanged,_:=os.ReadFile(filepath.Join(game,"teams","a.ban"));if digestBytes(unchanged)!=digestBytes(original){t.Fatal("rollback touched original")}
   _=os.WriteFile(filepath.Join(game,"teams","created.ban"),[]byte{0xac,0xed,0,5,99},0600)
-  if _,err=inspect(payload,game);err==nil||!strings.Contains(err.Error(),"já existe"){t.Fatalf("did not reject unknown created team: %v",err)}
+  if _,err=inspect(payload,game);err==nil||!strings.Contains(err.Error(),"não reconhecido"){t.Fatalf("did not reject unknown created team: %v",err)}
 }
 
 func TestV3MixedAlreadyInstalledAndNewAddition(t *testing.T){

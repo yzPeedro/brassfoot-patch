@@ -65,7 +65,7 @@ func diagnose(err error) Diagnostic {
 	if errors.As(err, &unknown) {
 		expected := strings.Join(unknown.Accepted, "\n")
 		return Diagnostic{"BF-104", "Arquivos do jogo diferentes da versão suportada",
-			"O arquivo " + unknown.Relative + " não corresponde ao original esperado. Isso pode ocorrer se já existe outro patch, arquivos foram modificados ou o Brasfoot é de outra edição.",
+			"O arquivo " + unknown.Relative + " não corresponde ao original esperado. Isso pode ocorrer se já existe outro patch, arquivos foram modificados ou o Brasfoot é de outra edição, e o hub não tem neste computador a cópia original para refazer o arquivo.",
 			"Não apague arquivos nem force a instalação. Use uma instalação original compatível e tente novamente. Seus saves permanecem intactos.",
 			"Arquivo: " + unknown.Relative + "\nSHA-256 encontrado: " + unknown.Actual + "\nSHA-256 aceitos: \n" + expected}
 	}

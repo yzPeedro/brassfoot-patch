@@ -41,6 +41,8 @@ type ManifestFile struct {
 	VanillaSize            int64         `json:"vanillaSize,omitempty"`
 	VanillaMissing         bool          `json:"vanillaMissing,omitempty"`
 	LocalSource            string        `json:"-"`
+	LocalBase              string        `json:"-"`
+	EmptyBase              bool          `json:"-"`
 }
 type Item struct {
 	File             ManifestFile
@@ -320,7 +322,7 @@ func inspect(payloadPath, gamePath string) (Plan, error) {
 			isInstalled = existing == entry.SHA256
 			if !isInstalled {
 				if mode == "add" {
-					return Plan{}, fmt.Errorf("recusada adição: %s já existe com outro hash", entry.Path)
+					return Plan{}, &UnknownOriginalError{Relative: entry.Path, Actual: existing, Accepted: []string{entry.SHA256}}
 				}
 				ok := false
 				for _, v := range entry.AcceptedOriginalSHA256 {
