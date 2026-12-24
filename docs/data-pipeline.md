@@ -169,7 +169,7 @@ O snapshot não traz características individuais. Para cada atleta, o compilado
 
 Se encontrar, os atributos do jogo são preservados (`attributesPreserved`). Se não, usa padrões explícitos de representação, que não são avaliação do atleta:
 
-- características por posição (`DERIVED_TRAITS`);
+- características estimadas (`tools/player_traits.py`): par sorteado de forma estável pelo nome e pela posição, com a frequência dos pares do jogo original;
 - idade 25 se não houver data de nascimento;
 - nacionalidade do clube;
 - lado direito;
@@ -181,7 +181,8 @@ Outras regras:
 
 - **Idade:** calculada pela data de nascimento na data de referência (`--reference-date`, padrão hoje em São Paulo).
 - **Identificador:** o identificador interno (`tid`) é derivado do SHA-256 de arquivo + ID da fonte, sem colidir com jogadores originais.
-- **Registros inválidos:** registros herdados com `f` ou `i` fora de `0/1`, ou com características incompatíveis com a função (goleiro com características de linha e vice-versa), recebem os padrões da posição e são contados no relatório.
+- **Registros inválidos:** registros herdados com `f` ou `i` fora de `0/1`, ou com características que não existem na posição (`ROLE_TRAITS`; por exemplo, zagueiro com Finalização), recebem a estimativa da posição e são contados no relatório.
+- **Base antiga:** `python -m tools.refresh_traits --teams <teams> --output <saída> --jdk <JDK17>/bin` troca os pares genéricos das versões até a 2026.6.44 e confere que nada além das características mudou.
 - **Ordem estável:** se o elenco final tem os mesmos fatos da base anterior, a ordem anterior é mantida. Mudanças só de ordem ou de numeração da fonte não geram arquivo diferente.
 
 ### Estrela e Top Mundial

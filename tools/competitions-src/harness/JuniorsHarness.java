@@ -149,7 +149,17 @@ public final class JuniorsHarness {
                 if (real && age > 20) aged++;
             }
             if (real) {
-                check(created == 0, "temporada " + (s + 1) + ": nenhum junior criado (" + created + " novos)");
+                check(s == 0 ? created == 0 : created > 0, "temporada " + (s + 1) + ": " + created + " juniores que nao vieram do arquivo");
+                int empty = 0;
+                int over = 0;
+                for (Object item : c.a.SR.P()) {
+                    int size = ((ah) item).ky().size();
+                    if (size == 0) empty++;
+                    if (size > 20 && s > 3) over++;
+                }
+                check(over == 0, "temporada " + (s + 1) + ": bases acima de 20 depois da saida dos Sub-20 iniciais: " + over);
+                out.println("temporada " + (s + 1) + ": ano " + (c.a.SR.op() + c.a.SR.H() - 1) + ", " + c.a.SR.Q().size() + " juniores, "
+                        + empty + " de " + c.a.SR.P().size() + " clubes sem base, " + c.a.SR.O().size() + " profissionais");
                 check(aged == 0, "temporada " + (s + 1) + ": nenhum junior com 21 anos ou mais na base (" + aged + ")");
             } else {
                 out.println("temporada " + (s + 1) + ": modo original gerou " + created + " juniores");

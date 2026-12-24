@@ -20,6 +20,7 @@ from zoneinfo import ZoneInfo
 from tools.collect_live_rosters import GAME_COUNTRIES, key
 from tools.roster_position_map import display_player_name, legacy_display_name, resolve_positions
 from tools.audit_official_roster_tsv import IDENTITIES
+from tools.player_traits import compatible, derive_traits
 
 ROOT=Path(__file__).resolve().parents[1]
 # Numeric codes observed in original team files. Not FIFA/ISO/provider IDs.
@@ -48,7 +49,6 @@ COUNTRIES=GAME_COUNTRIES | {
     "Comoros":202,"South Sudan":209,"Guadeloupe":217,"Martinique":219,"French Guiana":220,
 }
 FIELDS=["aid","b","c","d","e","f","g","h","hash","i","j","sid","tid"]
-DERIVED_TRAITS={0:(2,0),1:(6,12),2:(7,10),3:(11,12),4:(9,13)}
 
 
 def sao_paulo_today():
@@ -263,7 +263,7 @@ def compile_rosters(base_game, original_game, output, snapshot, supplements, fal
                     player=dict(match)
                     counts["attributesPreserved"]+=1
                 else:
-                    trait1,trait2=DERIVED_TRAITS[position]
+                    trait1,trait2=derive_traits(position,name)
                     # This is a necessary editable game representation, not a
                     # factual assessment of the player's individual strengths.
                     player={"aid":0,"b":False,"c":team["a"],"d":25,"e":position,"f":0,
@@ -313,11 +313,11 @@ def compile_rosters(base_game, original_game, output, snapshot, supplements, fal
             if invalid_role_attributes:
                 player["f"] = 0
                 player["i"] = 0
-                player["g"], player["h"] = DERIVED_TRAITS[player["e"]]
+                player["g"], player["h"] = derive_traits(player["e"], player["name"])
                 counts["invalidLegacyPlayersRepaired"] += 1
                 report["defaults"]["legacyInvalidAttributes"] += 1
-            if (player["e"] == 0 and (player["g"] > 3 or player["h"] > 3)) or (player["e"] != 0 and (player["g"] < 4 or player["h"] < 4)):
-                player["g"], player["h"] = DERIVED_TRAITS[player["e"]]
+            if not compatible(player["e"], (player["g"], player["h"])):
+                player["g"], player["h"] = derive_traits(player["e"], player["name"])
                 report["defaults"]["roleIncompatibleTraits"] += 1
             original_name=player["name"]
             if status_data:

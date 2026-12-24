@@ -49,14 +49,14 @@ Todas passam por `F.a(ah, int, F, int, String, Boolean)`: nome por `au(país)`, 
    - compilação dos atletas de 18 a 20 anos (idade exata pela data de nascimento na data de referência) para `e.t.m` dos `.ban`, por `WorldBuild` com o modo de juniores `replace`;
    - potencial estimado documentado, nunca 0.
 2. **Motor (classe auxiliar e transformações localizadas, só com o marcador do componente instalado):**
-   - `best.f.c`: não gera juniores;
-   - `best.F.gf`: idade +1; aos 21 o júnior sai da base (promoção se houver vaga; senão fica sem clube). Não regera e não repõe;
-   - reposição por aposentadoria: não gera júnior;
+   - `best.f.c`: na criação da carreira não gera juniores (só valem os Sub-20 do arquivo); nas viradas de temporada a geração original funciona normalmente;
+   - `best.F.gf`: nos clubes com Sub-20 real, até a 4ª temporada, idade +1 e saída aos 21 (promoção se houver vaga; senão fica sem clube). Nos demais casos vale a regra original;
+   - reposição por aposentadoria: regra original;
    - `a.ds`: sem teto de 20 na exibição e na compra.
 3. **Sem campos novos nos saves:** o estado continua nos objetos existentes.
 4. **Testes:** harness com carreira em cópia isolada. Conferências:
    - quantidade de juniores igual ao arquivo;
-   - nenhum júnior gerado;
+   - nenhum júnior gerado na criação e novos juniores a cada virada;
    - promoção e saída aos 21;
    - várias temporadas;
    - save e recarga.

@@ -11,7 +11,8 @@ import re
 import subprocess
 import unicodedata
 
-from tools.compile_live_rosters import DERIVED_TRAITS, age_on
+from tools.compile_live_rosters import age_on
+from tools.player_traits import derive_traits
 from tools.world.common import CATALOG, best_name_score, key, load_raw, write_json
 from tools.world.kits import render_crest, render_kit
 
@@ -270,9 +271,9 @@ def roster_rows(players: list[dict], club_file: str, country: int, originals: di
             provenance["traits"] = "jogador original"
             counts["preservedTraits"] += 1
         else:
-            traits = DERIVED_TRAITS[code]
+            traits = derive_traits(code, p["name"])
             star, top, status, digest = False, False, 0, 0
-            provenance["traits"] = "padrão da posição"
+            provenance["traits"] = "estimada (player_traits v1)"
             counts["derivedTraits"] += 1
         flank = p.get("flank")
         if match and match.get("tid"):

@@ -10,8 +10,9 @@ import re
 import shutil
 
 from tools.collect_live_rosters import key
-from tools.compile_live_rosters import (COUNTRIES, DERIVED_TRAITS, ROOT, compile_rosters, load_catalog, run,
+from tools.compile_live_rosters import (COUNTRIES, ROOT, compile_rosters, load_catalog, run,
                                         sao_paulo_today)
+from tools.player_traits import is_estimate
 from tools.roster_position_map import display_player_name, legacy_display_name
 
 RULE = "source-complete-and-alarms"
@@ -133,13 +134,14 @@ def provenance_defaults(report_club, team):
 
 def estimated(player, provenance=frozenset(), previous=None):
     traits = (player.get("g"), player.get("h"))
-    derived = traits == DERIVED_TRAITS.get(player.get("e"))
+    derived = is_estimate(player.get("e"), player.get("name") or "", traits)
     categories = set(provenance)
     if player.get("hash") == 0:
         categories.add("statusAndHash")
         if derived:
             categories.add("traits")
-    if previous is not None and derived and traits != (previous.get("g"), previous.get("h")):
+    same_role = previous is not None and previous.get("e") == player.get("e")
+    if same_role and derived and traits != (previous.get("g"), previous.get("h")):
         categories.add("traits")
     return categories
 

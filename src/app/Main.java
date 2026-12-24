@@ -307,6 +307,30 @@ public final class Main {
                 + ",\"identitiesSupplied\":" + identityUpdates + ",\"players\":" + players + "}");
     }
 
+    private static void setTraits(Path sourceDir, Path changes, Path destinationDir) throws Exception {
+        Map<String, List<String[]>> byFile = new HashMap<>();
+        for (String row : Files.readAllLines(changes, StandardCharsets.UTF_8)) {
+            String[] v = row.split("\t", -1);
+            if (v.length != 5) throw new IllegalArgumentException("Expected 5 columns in traits row");
+            byFile.computeIfAbsent(v[0], unused -> new ArrayList<>()).add(v);
+        }
+        Files.createDirectories(destinationDir);
+        int players = 0;
+        for (Map.Entry<String, List<String[]>> entry : byFile.entrySet()) {
+            Path destination = destinationDir.resolve(entry.getKey());
+            if (Files.exists(destination)) throw new FileAlreadyExistsException(destination.toString());
+            t team = load(sourceDir.resolve(entry.getKey()));
+            for (String[] v : entry.getValue()) {
+                g p = (v[1].equals("players") ? team.l : team.m).get(Integer.parseInt(v[2]));
+                p.g = parseIntField(v[3], "g", 0, 13);
+                p.h = parseIntField(v[4], "h", 0, 13);
+                players++;
+            }
+            store(team, destination);
+        }
+        System.out.println("{\"teams\":" + byFile.size() + ",\"players\":" + players + "}");
+    }
+
     private static void usage() {
         System.err.println("Usage:");
         System.err.println("  inspect <original.ban>");
@@ -316,6 +340,7 @@ public final class Main {
         System.err.println("  export-directory <installation/teams> <out-json-directory>");
         System.err.println("  replace-roster <original.ban> <roster.tsv> <new.ban>");
         System.err.println("  batch-rosters <base-teams-dir> <tsv-dir> <new-teams-dir> [identities.tsv]");
+        System.err.println("  set-traits <base-teams-dir> <changes.tsv> <new-teams-dir>");
     }
 
     public static void main(String[] args) throws Exception {
@@ -354,6 +379,11 @@ public final class Main {
             case "replace-roster": {
                 if (args.length != 4) {usage(); System.exit(2);}
                 replaceRoster(Path.of(args[1]), Path.of(args[2]), Path.of(args[3]));
+                break;
+            }
+            case "set-traits": {
+                if (args.length != 4) {usage(); System.exit(2);}
+                setTraits(Path.of(args[1]), Path.of(args[2]), Path.of(args[3]));
                 break;
             }
             case "audit-directory": {

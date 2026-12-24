@@ -20,7 +20,7 @@ SHEET = re.compile(r"sumulas/2026/(\d+)se\.pdf")
 MODEL = {
     "level": "mediana do nivel dos clubes oficiais da Serie D 2026 ja existentes no jogo",
     "reputation": "mediana da reputacao desses mesmos clubes",
-    "traits": "caracteristicas padrao da posicao (DERIVED_TRAITS), como no Super Update",
+    "traits": "caracteristicas estimadas por posicao (tools/player_traits.py), como no Super Update",
     "star": "nenhum jogador marcado como estrela ou destaque",
     "age": "idade em 13/09/2026 pela data de nascimento com fonte; sem data, 25 anos (estimativa marcada)",
     "nationality": "nacionalidade com fonte; sem fonte, Brasil (estimativa marcada)",

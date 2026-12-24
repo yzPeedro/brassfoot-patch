@@ -8,7 +8,9 @@ public final class CompJuniores {
     static final String MARKER = "juniores-reais.json";
     static final int MAX_AGE = 20;
     static final int MAX_PROFESSIONALS = 35;
+    static final int LAST_REAL_TURN = 4;
     private static Boolean real;
+    private static java.util.Set known;
 
     private CompJuniores() {
     }
@@ -42,30 +44,36 @@ public final class CompJuniores {
     }
 
     public static boolean skipGeneration(f state, boolean season) {
-        if (!realMode()) return false;
-        if (!season) {
-            java.util.Set clubs = researched();
-            ArrayList teams = a.SR.P();
-            int cleared = 0;
-            for (int i = 0; i < teams.size(); i++) {
-                ah club = (ah) teams.get(i);
-                if (clubs.contains(club.jY().toLowerCase())) continue;
-                ArrayList juniors = club.ky();
-                for (int j = 0; j < juniors.size(); j++) {
-                    ((F) juniors.get(j)).n(null);
-                    a.SR.Q().remove(juniors.get(j));
-                    cleared++;
-                }
-                juniors.clear();
+        if (season || !realMode()) return false;
+        java.util.Set clubs = researched();
+        ArrayList teams = a.SR.P();
+        int cleared = 0;
+        for (int i = 0; i < teams.size(); i++) {
+            ah club = (ah) teams.get(i);
+            if (clubs.contains(club.jY().toLowerCase())) continue;
+            ArrayList juniors = club.ky();
+            for (int j = 0; j < juniors.size(); j++) {
+                ((F) juniors.get(j)).n(null);
+                a.SR.Q().remove(juniors.get(j));
+                cleared++;
             }
-            log(clubs.size() + " clubes com Sub-20 real; " + cleared + " juniores de clubes sem pesquisa retirados", null);
+            juniors.clear();
         }
+        log(clubs.size() + " clubes com Sub-20 real; " + cleared + " juniores de clubes sem pesquisa retirados", null);
         return true;
+    }
+
+    private static boolean initialSquad(F player) {
+        if (a.SR.H() > LAST_REAL_TURN) return false;
+        ah club = player.fg();
+        if (club == null) return true;
+        if (known == null) known = researched();
+        return known.contains(club.jY().toLowerCase());
     }
 
     public static boolean seasonTurn(F player) {
         try {
-            if (!realMode()) return false;
+            if (!realMode() || !initialSquad(player)) return false;
             int age = player.getIdade() + 1;
             ah club = player.fg();
             if (age > MAX_AGE) {
@@ -90,12 +98,7 @@ public final class CompJuniores {
     }
 
     public static F replacement(ah club, int position, F reuse, int value, String name, Boolean season) {
-        if (!realMode()) return F.a(club, position, reuse, value, name, season);
-        if (club == null) return null;
-        int[] minimum = {2, 3, 3, 6, 4};
-        int[] counts = club.J(true);
-        boolean short_ = club.kc().size() < 16 || position >= 0 && position < counts.length && counts[position] < minimum[position];
-        return short_ ? F.a(club, position, reuse, value, name, season) : null;
+        return F.a(club, position, reuse, value, name, season);
     }
 
     public static boolean academyLabel(javax.swing.JLabel label, ah club) {

@@ -13,7 +13,8 @@ from pathlib import Path
 
 from tools.world.common import key
 from tools.build_brazil_new_clubs_2026 import nationality_lookup
-from tools.world.compile_game import DERIVED_TRAITS, b64, java_tools, run, stable
+from tools.player_traits import derive_traits
+from tools.world.compile_game import b64, java_tools, run, stable
 
 ROOT = Path(__file__).resolve().parents[1]
 REFERENCE = date(2026, 1, 1)
@@ -137,7 +138,7 @@ def build(args: argparse.Namespace) -> dict:
             while tid in issued:
                 tid += 1
             issued.add(tid)
-            traits = DERIVED_TRAITS[code]
+            traits = derive_traits(code, name)
             rows.append({"name": name, "fullName": player.get("fullName"), "birthDate": born, "age": age,
                          "position": code, "country": nation, "hash": value, "trait1": traits[0],
                          "trait2": traits[1], "tid": tid, "model": model, "provenance": provenance,
