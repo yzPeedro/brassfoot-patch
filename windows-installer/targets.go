@@ -372,6 +372,7 @@ func rebuildEdited(f ManifestFile, hash string) (ManifestFile, bool) {
 func adoptEdited(m Manifest, game string) Manifest {
 	out := m
 	out.Files = append([]ManifestFile{}, m.Files...)
+	harvested := false
 	for i, f := range out.Files {
 		if f.Path == gameExecutablePath {
 			continue
@@ -379,6 +380,10 @@ func adoptEdited(m Manifest, game string) Manifest {
 		hash, err := sha(filepath.Join(game, filepath.FromSlash(f.Path)))
 		if err != nil || !editedFile(f, hash) || (!f.VanillaMissing && !validHash.MatchString(f.VanillaSHA256)) {
 			continue
+		}
+		if !f.VanillaMissing && !harvested {
+			harvestOriginals(m, game)
+			harvested = true
 		}
 		if rebuilt, ok := rebuildEdited(f, hash); ok {
 			out.Files[i] = rebuilt

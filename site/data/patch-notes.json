@@ -1,20 +1,23 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T09:01:10-03:00",
+  "updatedAt": "2026-12-27T15:44:03-03:00",
   "entries": [
     {
       "id": "patch-2026-6-44",
       "version": "2026.6.44",
-      "date": "2026-12-24T09:01:10-03:00",
-      "title": "Três vínculos e sete idades atualizados",
+      "date": "2026-12-27T15:44:03-03:00",
+      "title": "Características, base e atualização corrigidas",
       "kind": "patch",
-      "summary": "Adiciona um jogador, retira dois e atualiza sete idades.",
+      "summary": "Características dos jogadores variadas como no jogo original, base com juniores novos todo ano, correção dos erros BF-199 e BF-104 na atualização (hub 1.4.7) e elencos do dia.",
       "changes": [
+        "Características variadas por jogador, na proporção do jogo original (estimativas; valem para carreiras novas).",
+        "Zagueiros dos elencos sem Finalização.",
+        "Base volta a receber juniores a cada temporada, inclusive em carreiras em andamento.",
+        "Hub 1.4.7: times e ligas alterados vão para o backup e não travam mais a atualização (BF-199 e BF-104).",
         "Igor Carius adicionado a Goiás.",
         "Lukas Ceh e Pablo Baianinho retirados de NK Celje e Paysandu.",
         "Sete idades atualizadas.",
-        "Diferenças sem confirmação ficaram retidas e os últimos dados publicados foram preservados.",
-        "Hub 1.4.6, executável, ligas, escudos, camisas e campo animado permanecem iguais."
+        "Ligas, escudos, camisas e campo animado permanecem iguais."
       ],
       "url": "https://github.com/yzPeedro/brassfoot-patch/releases/tag/v2026.6.44"
     },

@@ -191,7 +191,6 @@ func preparePayloadWithFS(fsys fs.FS, gamePath, staged string) error {
 	if err != nil {
 		return err
 	}
-	harvestOriginals(manifest, game)
 	filtered := adoptEdited(withoutForeignCrests(manifest, game), game)
 	if body, err = json.MarshalIndent(filtered, "", "  "); err != nil {
 		return err

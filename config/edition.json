@@ -4,7 +4,7 @@
   "PATCH_YEAR": 2026,
   "version": "2026.6.44",
   "channel": "stable",
-  "releaseNotes": "Adiciona um jogador, retira dois e atualiza sete idades.",
+  "releaseNotes": "Características dos jogadores variadas como no jogo original, base com juniores novos todo ano, correção dos erros BF-199 e BF-104 na atualização (hub 1.4.7) e elencos do dia.",
   "repository": "yzPeedro/brassfoot-patch",
   "siteUrl": "https://yzpeedro.github.io/brassfoot-patch/",
   "platforms": [

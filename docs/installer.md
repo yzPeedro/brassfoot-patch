@@ -137,6 +137,8 @@ O jogo precisa estar fechado; o hub verifica os processos `bf22-23.exe`, `brasfo
 
 ### Cofre de originais
 
+Desde o hub 1.4.7, uma equipe ou o `BRA.cfg` com conteúdo desconhecido não trava a operação: o arquivo do usuário vai para o backup e é refeito a partir da cópia original guardada. Sem essa cópia, o hub para com BF-104. Se o componente do arquivo não está instalado nem foi escolhido, o arquivo fica como está.
+
 Para devolver os elencos e os escudos originais, o hub guarda em `%LOCALAPPDATA%\BrassfootPatch2026\originals\` uma cópia de cada arquivo do jogo cujo SHA-256 é o do jogo original (`vanillaSha256` no manifesto), nomeada pelo próprio hash. As cópias vêm do jogo antes da primeira instalação, dos backups de instalação e dos backups completos já existentes. Se faltar alguma, a remoção dos elencos fica indisponível e a tela Remover leva a **Configurações > Instalação original**, onde o usuário escolhe uma pasta do Brasfoot sem patch e o hub copia apenas os arquivos idênticos aos originais. O projeto nunca distribui arquivos originais.
 
 ## Backups

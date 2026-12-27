@@ -102,6 +102,13 @@ Gera os arquivos de equipe `.ban` a partir do snapshot, fora do jogo.
 - **Dependências:** `src/app/Main.java` (subcomandos `export-directory` e `batch-rosters`), `tools/roster_position_map.py`, `tools/audit_official_roster_tsv.py` e `config/club-identity-<ano>.json`.
 - **Restrições:** aborta se um alvo de `config/player-status-<ano>.json` não casar exatamente uma vez; recusa saída dentro das bases.
 
+### Características e juniores
+
+- `tools/player_traits.py`: características estimadas por jogador, com sorteio estável pelo nome e pesos do jogo original.
+- `tools/refresh_traits.py`: troca características genéricas ou incompatíveis de elencos já compilados e recusa qualquer outra diferença.
+- `tools/world/refresh_snapshot_traits.py`: leva essas trocas para `config/super-update-world-2026.json`; rode antes de `site_export`.
+- `tools/upgrade_juniors.py`: troca só `best/CompJuniores.class` em um executável já montado.
+
 ### `tools/roster_position_map.py`
 
 Biblioteca sem CLI. Converte rótulos de posição da fonte em códigos do jogo (`0` goleiro, `1` lateral, `2` zagueiro, `3` meio-campo, `4` atacante), extrai o lado do campo de posições explícitas (`position_flank`) e aplica a regra de exibição de nomes em duas palavras (`display_player_name`). Rótulos ambíguos levantam erro em vez de serem adivinhados.
