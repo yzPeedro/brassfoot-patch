@@ -1,7 +1,26 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T15:44:03-03:00",
+  "updatedAt": "2026-12-28T08:59:52-03:00",
   "entries": [
+    {
+      "id": "patch-2026-6-45",
+      "version": "2026.6.45",
+      "date": "2026-12-28T08:59:52-03:00",
+      "title": "Dez vínculos e um técnico atualizados",
+      "kind": "patch",
+      "summary": "Registra duas transferências, adiciona três jogadores, retira cinco e atualiza 53 idades e um técnico.",
+      "changes": [
+        "Abner deixa Riga e passa a integrar CRB.",
+        "Diego Gonçalves deixa Criciúma e passa a integrar CRB.",
+        "Luan Candido, Robert Santos e Kristijan Trapanovski adicionados a Athletico Paranaense, CRB e Osijek.",
+        "Cinco jogadores retirados em cinco clubes.",
+        "53 idades atualizadas.",
+        "CRB: Luizinho Lopes assume como técnico.",
+        "Diferenças sem confirmação ficaram retidas e os últimos dados publicados foram preservados.",
+        "Hub 1.4.7, executável, ligas, escudos, camisas e campo animado permanecem iguais."
+      ],
+      "url": "https://github.com/yzPeedro/brassfoot-patch/releases/tag/v2026.6.45"
+    },
     {
       "id": "patch-2026-6-44",
       "version": "2026.6.44",
