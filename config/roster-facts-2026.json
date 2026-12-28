@@ -4298,6 +4298,102 @@
       "teamFile": "teams/paysandu.ban",
       "action": "remove",
       "source": "docs/releases/v2026.6.44.md"
+    },
+    {
+      "version": "2026.6.45",
+      "date": "2026-12-28",
+      "player": "Capi",
+      "teamFile": "teams/albacete_esp.ban",
+      "action": "remove",
+      "source": "docs/releases/v2026.6.45.md"
+    },
+    {
+      "version": "2026.6.45",
+      "date": "2026-12-28",
+      "player": "Luan Candido",
+      "teamFile": "teams/athleticoparanaense_bra.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.45.md"
+    },
+    {
+      "version": "2026.6.45",
+      "date": "2026-12-28",
+      "player": "Guilherme Aquino",
+      "teamFile": "teams/avai_bra.ban",
+      "action": "remove",
+      "source": "docs/releases/v2026.6.45.md"
+    },
+    {
+      "version": "2026.6.45",
+      "date": "2026-12-28",
+      "player": "Julian Araujo",
+      "teamFile": "teams/bournemouth_ing.ban",
+      "action": "remove",
+      "source": "docs/releases/v2026.6.45.md"
+    },
+    {
+      "version": "2026.6.45",
+      "date": "2026-12-28",
+      "player": "Abner",
+      "teamFile": "teams/crb_bra.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.45.md"
+    },
+    {
+      "version": "2026.6.45",
+      "date": "2026-12-28",
+      "player": "Diego Gonçalves",
+      "teamFile": "teams/crb_bra.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.45.md"
+    },
+    {
+      "version": "2026.6.45",
+      "date": "2026-12-28",
+      "player": "Robert Santos",
+      "teamFile": "teams/crb_bra.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.45.md"
+    },
+    {
+      "version": "2026.6.45",
+      "date": "2026-12-28",
+      "player": "Diego Gonçalves",
+      "teamFile": "teams/criciuma_bra.ban",
+      "action": "remove",
+      "source": "docs/releases/v2026.6.45.md"
+    },
+    {
+      "version": "2026.6.45",
+      "date": "2026-12-28",
+      "player": "Tiago Olmedo",
+      "teamFile": "teams/fcandorra_esp.ban",
+      "action": "remove",
+      "source": "docs/releases/v2026.6.45.md"
+    },
+    {
+      "version": "2026.6.45",
+      "date": "2026-12-28",
+      "player": "Adrián Rodríguez",
+      "teamFile": "teams/laspalmas_esp.ban",
+      "action": "remove",
+      "source": "docs/releases/v2026.6.45.md"
+    },
+    {
+      "version": "2026.6.45",
+      "date": "2026-12-28",
+      "player": "Kristijan Trapanovski",
+      "teamFile": "teams/osijek_cro.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.45.md"
+    },
+    {
+      "version": "2026.6.45",
+      "date": "2026-12-28",
+      "player": "Abner",
+      "teamFile": "teams/riga_let.ban",
+      "action": "remove",
+      "source": "docs/releases/v2026.6.45.md"
     }
   ]
 }

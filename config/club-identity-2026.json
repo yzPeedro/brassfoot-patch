@@ -1183,13 +1183,13 @@
       "teamFile": "teams/crb_bra.ban",
       "fields": {
         "manager": {
-          "value": "Fábio Matias",
+          "value": "Luizinho Lopes",
           "sourceUrl": "https://www.365scores.com/football/team/crb-1784/squad",
-          "sourcePublishedAt": "2026-11-23T15:53:33.130959+00:00",
+          "sourcePublishedAt": "2026-12-28T11:57:13.620557+00:00",
           "sourceLevel": "365scores-squad-staff",
           "sourceRole": "Coach",
-          "sourceId": 153664,
-          "recordedAt": "2026-11-23"
+          "sourceId": 101655,
+          "recordedAt": "2026-12-28"
         }
       }
     },
