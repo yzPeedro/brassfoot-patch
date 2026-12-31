@@ -1,7 +1,26 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T10:58:10-03:00",
+  "updatedAt": "2026-12-31T09:09:34-03:00",
   "entries": [
+    {
+      "id": "patch-2026-6-47",
+      "version": "2026.6.47",
+      "date": "2026-12-31T09:09:34-03:00",
+      "title": "Nove vínculos e 25 idades atualizados",
+      "kind": "patch",
+      "summary": "Registra duas transferências, adiciona seis jogadores, retira um e atualiza 25 idades e uma posição.",
+      "changes": [
+        "Ilias Akhomach deixa Villareal e passa a integrar Valencia.",
+        "Melk deixa Ceará e passa a integrar Grêmio.",
+        "Seis jogadores adicionados em quatro clubes.",
+        "Adu Ares retirado de Eibar.",
+        "25 idades atualizadas.",
+        "Uma posição atualizada.",
+        "Diferenças sem confirmação ficaram retidas e os últimos dados publicados foram preservados.",
+        "Hub 1.4.7, executável, ligas, escudos, camisas e campo animado permanecem iguais."
+      ],
+      "url": "https://github.com/yzPeedro/brassfoot-patch/releases/tag/v2026.6.47"
+    },
     {
       "id": "patch-2026-6-46",
       "version": "2026.6.46",
