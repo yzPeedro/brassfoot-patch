@@ -4786,6 +4786,94 @@
       "teamFile": "teams/wolfsbergerac_aut.ban",
       "action": "add",
       "source": "docs/releases/v2026.6.46.md"
+    },
+    {
+      "version": "2026.6.47",
+      "date": "2026-12-31",
+      "player": "Sebastián Figueredo",
+      "teamFile": "teams/Saburtalo_Geo.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.47.md"
+    },
+    {
+      "version": "2026.6.47",
+      "date": "2026-12-31",
+      "player": "Lucas Robertone",
+      "teamFile": "teams/almeria_esp.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.47.md"
+    },
+    {
+      "version": "2026.6.47",
+      "date": "2026-12-31",
+      "player": "Melk",
+      "teamFile": "teams/ceara_bra.ban",
+      "action": "remove",
+      "source": "docs/releases/v2026.6.47.md"
+    },
+    {
+      "version": "2026.6.47",
+      "date": "2026-12-31",
+      "player": "Adu Ares",
+      "teamFile": "teams/eibar_esp.ban",
+      "action": "remove",
+      "source": "docs/releases/v2026.6.47.md"
+    },
+    {
+      "version": "2026.6.47",
+      "date": "2026-12-31",
+      "player": "Alaettin Ekici",
+      "teamFile": "teams/fenerbahce_tur.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.47.md"
+    },
+    {
+      "version": "2026.6.47",
+      "date": "2026-12-31",
+      "player": "Kuzey Sapaz",
+      "teamFile": "teams/fenerbahce_tur.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.47.md"
+    },
+    {
+      "version": "2026.6.47",
+      "date": "2026-12-31",
+      "player": "Çağrı Balta",
+      "teamFile": "teams/fenerbahce_tur.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.47.md"
+    },
+    {
+      "version": "2026.6.47",
+      "date": "2026-12-31",
+      "player": "Melk",
+      "teamFile": "teams/gremio.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.47.md"
+    },
+    {
+      "version": "2026.6.47",
+      "date": "2026-12-31",
+      "player": "Alfred Gøthler",
+      "teamFile": "teams/leganes_esp.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.47.md"
+    },
+    {
+      "version": "2026.6.47",
+      "date": "2026-12-31",
+      "player": "Ilias Akhomach",
+      "teamFile": "teams/valencia_esp.ban",
+      "action": "add",
+      "source": "docs/releases/v2026.6.47.md"
+    },
+    {
+      "version": "2026.6.47",
+      "date": "2026-12-31",
+      "player": "Ilias Akhomach",
+      "teamFile": "teams/villareal_esp.ban",
+      "action": "remove",
+      "source": "docs/releases/v2026.6.47.md"
     }
   ]
 }
