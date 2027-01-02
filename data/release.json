@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "status": "published",
-  "publishedVersion": "2026.6.47",
-  "publishedAt": "2026-12-31T12:22:05.015578+00:00",
-  "assetName": "Brasfoot-Mega-Patch-2026.6.47-windows-x64.exe",
+  "publishedVersion": "2026.6.48",
+  "publishedAt": "2027-01-02T13:26:41.019078+00:00",
+  "assetName": "Brasfoot-Mega-Patch-2026.6.48-windows-x64.exe",
   "downloadUrl": "https://github.com/yzPeedro/brassfoot-patch/releases/latest/download/Brasfoot-Mega-Patch-windows-x64.exe",
   "fileSizeBytes": 7422976,
-  "sha256": "a3a7816a5acc8ac5c995922311c5b50ed9af5f0eba6fa27479b83e3aa2a0bc06",
+  "sha256": "f36b31d840156877eeb2f556222ca70b345b3f17639491442831a2493c4717ae",
   "competitionSeason": 2026,
   "editionStatus": "stable",
   "compatibilityVerifiedInGame": false,
   "gameplayVerified": false,
-  "releaseNotes": "Registra duas transferências, adiciona seis jogadores, retira um e atualiza 25 idades e uma posição."
+  "releaseNotes": "Corrige os estádios do Gama e do Brasília."
 }
