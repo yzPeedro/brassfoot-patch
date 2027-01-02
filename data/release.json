@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "status": "published",
-  "publishedVersion": "2026.6.48",
-  "publishedAt": "2027-01-02T13:26:41.019078+00:00",
-  "assetName": "Brasfoot-Mega-Patch-2026.6.48-windows-x64.exe",
+  "publishedVersion": "2026.6.49",
+  "publishedAt": "2027-01-02T17:01:50.248262+00:00",
+  "assetName": "Brasfoot-Mega-Patch-2026.6.49-windows-x64.exe",
   "downloadUrl": "https://github.com/yzPeedro/brassfoot-patch/releases/latest/download/Brasfoot-Mega-Patch-windows-x64.exe",
   "fileSizeBytes": 7422976,
-  "sha256": "f36b31d840156877eeb2f556222ca70b345b3f17639491442831a2493c4717ae",
+  "sha256": "38d63a8052f9cc41f9e25b3ae592ce2e0f85758f82218ec782241a8e8897d730",
   "competitionSeason": 2026,
   "editionStatus": "stable",
   "compatibilityVerifiedInGame": false,
   "gameplayVerified": false,
-  "releaseNotes": "Corrige os estádios do Gama e do Brasília."
+  "releaseNotes": "Proteção contra a trava ao avançar o dia, com registro do erro."
 }
