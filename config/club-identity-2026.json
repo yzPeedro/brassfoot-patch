@@ -802,6 +802,19 @@
       }
     },
     {
+      "teamFile": "teams/brasilia_df.ban",
+      "fields": {
+        "stadium": {
+          "value": "Ciro Machado do Espirito Santo",
+          "sourceUrl": "https://www.ffdf.com.br/pt/competicoes/jogo.php?id=1626&jogo=50730",
+          "sourcePublishedAt": "2026-02-22",
+          "sourceLevel": "federation-match-report",
+          "sourceRole": "Mandante",
+          "recordedAt": "2027-01-02"
+        }
+      }
+    },
+    {
       "teamFile": "teams/breidablik_isl.ban",
       "fields": {
         "manager": {
@@ -1694,6 +1707,19 @@
           "sourceRole": "Coach",
           "sourceId": 3431,
           "recordedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "teamFile": "teams/gama_bra.ban",
+      "fields": {
+        "stadium": {
+          "value": "Valmir Campelo Bezerra",
+          "sourceUrl": "https://www.ffdf.com.br/pt/competicoes/jogo.php?id=1626&jogo=52144",
+          "sourcePublishedAt": "2026-03-14",
+          "sourceLevel": "federation-match-report",
+          "sourceRole": "Mandante",
+          "recordedAt": "2027-01-02"
         }
       }
     },

@@ -1,7 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T09:09:34-03:00",
+  "updatedAt": "2027-01-02T10:04:50-03:00",
   "entries": [
+    {
+      "id": "patch-2026-6-48",
+      "version": "2026.6.48",
+      "date": "2027-01-02T10:04:50-03:00",
+      "title": "Estádios do Gama e do Brasília corrigidos",
+      "kind": "patch",
+      "summary": "Corrige os estádios do Gama e do Brasília.",
+      "changes": [
+        "Gama passa a ter o estádio Valmir Campelo Bezerra (Bezerrão), com 20.310 lugares.",
+        "Brasília passa a mandar os jogos no Ciro Machado do Espirito Santo (Defelê).",
+        "Vale para carreiras novas; carreiras salvas não são alteradas.",
+        "Elencos, hub 1.4.7, executável, ligas, escudos, camisas e campo animado permanecem iguais."
+      ],
+      "url": "https://github.com/yzPeedro/brassfoot-patch/releases/tag/v2026.6.48"
+    },
     {
       "id": "patch-2026-6-47",
       "version": "2026.6.47",

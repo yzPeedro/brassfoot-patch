@@ -2,7 +2,7 @@
   "schemaVersion": 4,
   "kind": "BRASFOOT_RELEASE_PATCH",
   "patchSeason": 2026,
-  "version": "2026.6.47",
+  "version": "2026.6.48",
   "publicationAllowed": true,
   "compatibilityTestedInGame": false,
   "channel": "stable",
@@ -2883,9 +2883,10 @@
     {
       "operation": "replace",
       "path": "teams/brasilia_df.ban",
-      "size": 2875,
-      "sha256": "b46eb1cccf215b800755ac9d4daba16c14376b423b8b99599d563ce4da911a73",
+      "size": 2883,
+      "sha256": "99c73736b9f1a58441b0a7e2ec9858d2674f63d423271ca75e849602780aeabc",
       "acceptedOriginalSha256": [
+        "b46eb1cccf215b800755ac9d4daba16c14376b423b8b99599d563ce4da911a73",
         "59aaa823540294b83576d13726e8d221b6c76ec9029c92a9aa455cdd363bcdd0"
       ],
       "allowMissing": true,
@@ -6598,9 +6599,10 @@
     {
       "operation": "replace",
       "path": "teams/gama_bra.ban",
-      "size": 1835,
-      "sha256": "65bf86c5fa0eee9c6e10298b8293776d5cc77e3202bd974876129e3ccdc5c59c",
+      "size": 1856,
+      "sha256": "10b500d139d27a2d8d8b9e4faf17506627745f96008c87889b38cb40e7e05874",
       "acceptedOriginalSha256": [
+        "65bf86c5fa0eee9c6e10298b8293776d5cc77e3202bd974876129e3ccdc5c59c",
         "161428938cefecee641aa815b7a99e6d108400ea24466bd9500ceea1516079a7"
       ],
       "allowMissing": true,
