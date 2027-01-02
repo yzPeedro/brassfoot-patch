@@ -56,6 +56,30 @@ def flatten_steps(recipe: dict) -> list[dict]:
     return steps
 
 
+def carry_over(variants: list[dict], earlier: list[dict], target: bytes, bridges: list[bytes]) -> list[dict]:
+    """Mantém as origens da receita anterior, encadeando pelo executável publicado quando o alvo mudou."""
+    target_sha = sha(target)
+    known = {item["originalSha256"] for item in variants} | {target_sha}
+    sources = {sha(item): item for item in bridges}
+    steps = {}
+    result = list(variants)
+    for item in earlier:
+        origin, reached = item["originalSha256"], item["targetSha256"]
+        if origin in known:
+            continue
+        if reached != target_sha:
+            if reached not in sources:
+                continue
+            if reached not in steps:
+                steps[reached] = recipe(sources[reached], target)
+            item = {"schemaVersion": 3, "path": EXECUTABLE, "originalSha256": origin, "targetSha256": target_sha,
+                    "originalSize": item["originalSize"], "targetSize": len(target),
+                    "steps": fit_chain(flatten_steps(item) + [steps[reached]])}
+        known.add(origin)
+        result.append(item)
+    return result
+
+
 def normalize_chains(patches: Path) -> int:
     changed = 0
     for path in sorted(patches.glob("*.json")):
@@ -107,7 +131,10 @@ def build(args: argparse.Namespace) -> dict:
             main_variants.append(recipe(source, full))
     write_recipe(main_path, main_variants)
 
-    patch_variants = [item for item in variants_of(args.patch_recipe.resolve()) if item.get("targetSha256") == patch_sha]
+    bridges = [path.read_bytes() for path in args.published_executable]
+    patch_variants = [recipe(item, patch) for item in bridges if sha(item) not in {original_sha, full_sha, patch_sha}]
+    patch_variants = carry_over(patch_variants, [item for item in variants_of(args.patch_recipe.resolve())
+                                                 if item["originalSha256"] != full_sha], patch, bridges)
     if not patch_variants:
         raise ValueError("patch-only recipe does not target the patch executable")
     if original_sha not in {item["originalSha256"] for item in patch_variants}:
@@ -118,8 +145,12 @@ def build(args: argparse.Namespace) -> dict:
     live_only = [item for item in live_only if sha(item) not in {live_sha, original_sha, full_sha, patch_sha}]
     live_variants = [recipe(original, live)] + [recipe(item, live) for item in live_only]
     live_variants += [recipe(full, live), recipe(patch, live)]
-    write_recipe(patches / LIVE_RECIPE, live_variants)
     original_variants = [recipe(full, original), recipe(patch, original), recipe(live, original)]
+    if args.published_recipes:
+        folder = args.published_recipes.resolve()
+        live_variants = carry_over(live_variants, variants_of(folder / LIVE_RECIPE), live, bridges)
+        original_variants = carry_over(original_variants, variants_of(folder / ORIGINAL_RECIPE), original, bridges)
+    write_recipe(patches / LIVE_RECIPE, live_variants)
     write_recipe(patches / ORIGINAL_RECIPE, original_variants)
 
     normalized = normalize_chains(patches)
@@ -206,6 +237,9 @@ def main() -> None:
     parser.add_argument("--full-executable", type=Path, required=True)
     parser.add_argument("--live-executable", type=Path, required=True)
     parser.add_argument("--patch-recipe", type=Path, required=True)
+    parser.add_argument("--published-executable", type=Path, action="append", default=[],
+                        help="executável da release anterior, para encadear as receitas quando o motor muda")
+    parser.add_argument("--published-recipes", type=Path, help="pasta patches/ da release anterior")
     parser.add_argument("--previous-live-executable", type=Path, action="append", default=[])
     parser.add_argument("--previous-live-only-executable", type=Path, action="append", default=[])
     parser.add_argument("--original-game", type=Path, help="instalação original do Brasfoot (somente leitura) para marcar o hash original de cada arquivo")

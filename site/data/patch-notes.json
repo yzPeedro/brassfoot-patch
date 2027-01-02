@@ -1,7 +1,23 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-02T10:04:50-03:00",
+  "updatedAt": "2027-01-02T13:30:24-03:00",
   "entries": [
+    {
+      "id": "patch-2026-6-49",
+      "version": "2026.6.49",
+      "date": "2027-01-02T13:30:24-03:00",
+      "title": "Proteção contra a trava ao avançar o dia",
+      "kind": "patch",
+      "summary": "Proteção contra a trava ao avançar o dia, com registro do erro.",
+      "changes": [
+        "Um erro num evento do calendário não prende mais a tela ao avançar o dia.",
+        "Série D e Copa do Brasil são montadas por outro caminho se a montagem normal falhar.",
+        "O erro fica gravado em avanco-erros.log, para ajudar a achar a causa da trava relatada na issue 55, ainda não confirmada.",
+        "Vale também para carreiras já salvas; o formato dos saves não muda.",
+        "Elencos, hub 1.4.7, ligas, escudos, camisas e campo animado permanecem iguais."
+      ],
+      "url": "https://github.com/yzPeedro/brassfoot-patch/releases/tag/v2026.6.49"
+    },
     {
       "id": "patch-2026-6-48",
       "version": "2026.6.48",

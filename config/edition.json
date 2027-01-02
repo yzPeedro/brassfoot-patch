@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "productName": "Brasfoot Mega Patch",
   "PATCH_YEAR": 2026,
-  "version": "2026.6.48",
+  "version": "2026.6.49",
   "channel": "stable",
-  "releaseNotes": "Corrige os estádios do Gama e do Brasília.",
+  "releaseNotes": "Proteção contra a trava ao avançar o dia, com registro do erro.",
   "repository": "yzPeedro/brassfoot-patch",
   "siteUrl": "https://yzpeedro.github.io/brassfoot-patch/",
   "platforms": [
