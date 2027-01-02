@@ -34,7 +34,8 @@ class JavaCompatTests(unittest.TestCase):
             require_java7(body, "exe")
 
     def test_builders_compile_for_java7(self):
-        for name in ("patch_competitions_2026.py", "patch_continental_cups_2026.py", "patch_world_cup_2026.py"):
+        for name in ("patch_competitions_2026.py", "patch_continental_cups_2026.py", "patch_world_cup_2026.py",
+                     "patch_day_guard.py"):
             text = (ROOT / "tools" / name).read_text(encoding="utf-8")
             self.assertNotIn('"--release", "8"', text, name)
             self.assertIn('"--release", JAVAC_RELEASE', text, name)
